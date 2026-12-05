@@ -6,7 +6,7 @@ One new page: `/card-grading-calculator` (free tool, "Is my card worth grading?"
 
 - Path: `/card-grading-calculator`
 - Title: `Is My Card Worth Grading? Free Calculator | CardSense`
-- Meta description: `Free card grading calculator: enter centering, condition and PSA, BGS, SGC or CGC fees to see the likely grade, profit per grade and break-even value.`
+- Meta description: `Free card grading calculator: enter centering, condition and PSA, BGS or CGC fees to see the likely grade, profit per grade and break-even value.`
 - H1: `Is My Card Worth Grading? Centering and Profit Calculator`
 - JSON-LD: `WebApplication`, `FAQPage`, `BreadcrumbList`
 - Sitemap: added automatically by `@astrojs/sitemap`
@@ -17,7 +17,7 @@ One new page: `/card-grading-calculator` (free tool, "Is my card worth grading?"
 - PSA fees and centering standards: read live from psacard.com. Tier names and the Super Express / Premier declared-value caps come from the 28 Nov 2026 archived copy of the same page, matched by price.
 - Beckett fees and the Pristine 10 centering line: read live from beckett.com. BGS 9.5 and lower centering figures come from Beckett's own scale as archived on 3 May 2026.
 - CGC Cards fees and scale: read live from cgccards.com.
-- SGC: gosgc.com blocked the check. Fees and front-centering figures are third-party reports and are labelled "not verified" on the page.
+- SGC: not included. gosgc.com blocked the check, so its fees and centering figures could not be verified, and the site does not publish unverified fees. The calculator covers PSA, BGS and CGC only. SGC was removed from the company picker, both tables, the sources, the copy and the JSON-LD feature list before release; an old `co=sgc` share link falls back to PSA.
 
 ## Internal links added
 

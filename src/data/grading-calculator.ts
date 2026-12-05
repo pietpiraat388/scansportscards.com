@@ -7,7 +7,7 @@ export const calculatorPage = {
   name: 'Is My Card Worth Grading? Calculator',
   title: 'Is My Card Worth Grading? Free Calculator | CardSense',
   description:
-    'Free card grading calculator: enter centering, condition and PSA, BGS, SGC or CGC fees to see the likely grade, profit per grade and break-even value.',
+    'Free card grading calculator: enter centering, condition and PSA, BGS or CGC fees to see the likely grade, profit per grade and break-even value.',
   eyebrow: 'Free tool',
   h1: 'Is My Card Worth Grading? Centering and Profit Calculator',
   lede: 'Enter the centering, the condition, a grading company, and what the card sells for raw and graded. You get a likely grade range, the profit or loss at each grade, the break-even price, and a straight answer.',

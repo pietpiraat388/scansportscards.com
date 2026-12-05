@@ -40,7 +40,7 @@ const schema = [
     dateModified: page.dateModified,
     featureList: [
       'Card centering calculator for front and back, from ratios, border widths, or a photo',
-      'Centering grade ceilings for PSA, BGS, SGC and CGC',
+      'Centering grade ceilings for PSA, BGS and CGC',
       'Profit or loss per grade after grading fees, shipping and selling fees',
       'Break-even graded value',
       'Shareable link with all inputs',
@@ -83,7 +83,7 @@ const feeRows = COMPANY_IDS.flatMap((id) =>
     max: t.maxValue === null ? 'Not published' : formatMoney(t.maxValue),
     turnaround: t.turnaround ?? `See ${COMPANIES[id].short}`,
     note: t.note,
-    flag: t.soldOut ? 'Sold out' : t.membersOnly ? 'Members only' : COMPANIES[id].unverified ? 'Not verified' : '',
+    flag: t.soldOut ? 'Sold out' : t.membersOnly ? 'Members only' : '',
   })),
 );
 
@@ -377,7 +377,7 @@ const sources = [
             background reading; the calculator is the math for one card.
           </p>
 
-          <h2 id="centering-standards">Card centering standards: PSA, BGS, SGC and CGC</h2>
+          <h2 id="centering-standards">Card centering standards: PSA, BGS and CGC</h2>
           <p>
             These are the centering figures the calculator uses. Each number is the largest share one border may take:
             55/45 means the wider border is no more than 55% of the pair.
@@ -417,12 +417,6 @@ const sources = [
               Pristine 10 line (50/50 front, 55/45 back) was read on Beckett's live page on {CHECKED_ON}. That page only
               exposed the top grade to our check, so 9.5 and lower come from Beckett's own scale as archived on 3 May
               2026. BGS half grades such as 8.5 have no centering figure of their own.
-            </li>
-            <li>
-              <strong>SGC</strong> (<a href={COMPANIES.sgc.standardsSource.url} rel="noopener">SGC grading scale</a>).
-              SGC's site blocked our check on {CHECKED_ON}. The front figures are the ones independent readers reported
-              from SGC's scale page in September and October 2026. SGC prints no back figure, so the calculator ignores
-              the back for SGC. Treat the SGC result as a guide and confirm on SGC's page.
             </li>
             <li>
               <strong>CGC</strong> (<a href={COMPANIES.cgc.standardsSource.url} rel="noopener">CGC Cards grading scale</a>,
@@ -483,12 +477,6 @@ const sources = [
               <strong>BGS</strong> (<a href={COMPANIES.bgs.feesSource.url} rel="noopener">Beckett service levels and pricing</a>,
               checked on {CHECKED_ON}). Beckett does not print a declared-value cap per tier. The Base level showed as
               sold out on the check date.
-            </li>
-            <li>
-              <strong>SGC</strong> (<a href={COMPANIES.sgc.feesSource.url} rel="noopener">SGC services and pricing</a>).
-              Not verified by us: SGC's site blocked our check on {CHECKED_ON}. The figures are the ones independent
-              fee trackers reported from SGC's page on 23 and 30 November 2026. Confirm on SGC's page or type your own
-              fee.
             </li>
             <li>
               <strong>CGC</strong> (<a href={COMPANIES.cgc.feesSource.url} rel="noopener">CGC Cards services and fees</a>,
@@ -594,7 +582,7 @@ const sources = [
               arrives after the peak is worth less than the number you typed.
             </li>
             <li>
-              <strong>Half grades are left out.</strong> PSA, SGC, CGC and BGS all award half points, mostly without a
+              <strong>Half grades are left out.</strong> PSA, BGS and CGC all award half points, mostly without a
               centering figure of their own. The ranges here use whole grades, plus BGS 9.5.
             </li>
           </ul>
@@ -887,11 +875,6 @@ const sources = [
       }
       if (r.feeTier?.soldOut) warnings.push(`${r.feeTier.name} was marked sold out when we checked.`);
       if (r.feeTier?.membersOnly) warnings.push(`${r.feeTier.name} needs a paid membership, which is not in the cost.`);
-      if (company.unverified) {
-        warnings.push(
-          `We could not read ${company.short}'s own pages on the check date, so its fees and centering figures here are reported by third parties. Confirm them before you submit.`,
-        );
-      }
       if (!backMeasured) warnings.push('The back is not measured, so the result assumes the back passes.');
 
       const all = r.allCompanies
@@ -1682,7 +1665,7 @@ const sources = [
 
   .calc-seg {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 0.4rem;
     margin: 0.75rem 0 1rem;
     padding: 0.3rem;

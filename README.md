@@ -25,7 +25,7 @@ Built with Astro as a fully static site. The only client-side JavaScript is the 
 | `/baseball-card-scanner` | Scan baseball cards from a photo |
 | `/football-card-scanner` | Scan NFL cards from a photo |
 | `/basketball-card-scanner` | Scan NBA cards from a photo |
-| `/card-grading-calculator` | Free tool: centering, likely grade, and profit per grade for PSA, BGS, SGC, CGC |
+| `/card-grading-calculator` | Free tool: centering, likely grade, and profit per grade for PSA, BGS, CGC |
 
 ## SEO / GEO
 

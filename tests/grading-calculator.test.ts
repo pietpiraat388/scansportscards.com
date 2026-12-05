@@ -113,7 +113,7 @@ test('PSA 5-point front leeway applies to 7, 8 and 9 but not to a 10', () => {
 });
 
 test('companies without a leeway rule give the same strict and lenient result', () => {
-  for (const id of ['bgs', 'sgc', 'cgc'] as const) {
+  for (const id of ['bgs', 'cgc'] as const) {
     const r = centeringCeiling(id, { lr: 63, tb: 50 }, null);
     assert.equal(r.strict?.grade, r.lenient?.grade);
   }
@@ -138,11 +138,8 @@ test('BGS back figures cap the centering subgrade', () => {
   assert.equal(centeringCeiling('bgs', centered, { lr: 90, tb: 50 }).strict?.grade, '7');
 });
 
-test('SGC prints no back figure, so the back never caps the result', () => {
-  assert.equal(centeringCeiling('sgc', centered, { lr: 90, tb: 90 }).strict?.grade, '10 Pristine');
-  assert.equal(centeringCeiling('sgc', { lr: 55, tb: 50 }, null).strict?.grade, '10 Gem');
-  assert.equal(centeringCeiling('sgc', { lr: 60, tb: 50 }, null).strict?.grade, '9');
-  assert.equal(centeringCeiling('sgc', { lr: 75, tb: 50 }, null).strict?.grade, '6');
+test('a grade with no printed back figure is not capped by the back', () => {
+  assert.equal(centeringCeiling('cgc', { lr: 65, tb: 50 }, { lr: 99, tb: 50 }).strict?.grade, '8');
 });
 
 test('CGC: Pristine needs 50/50, Gem Mint 55/45 with a 75/25 back, 9 allows 60/40 and 90/10', () => {
@@ -190,7 +187,6 @@ test('gradeLabel uses each company’s own names', () => {
   assert.equal(gradeLabel('bgs', 11), 'BGS 10 Pristine');
   assert.equal(gradeLabel('bgs', 10), 'BGS 9.5');
   assert.equal(gradeLabel('bgs', 9), 'BGS 9');
-  assert.equal(gradeLabel('sgc', 10), 'SGC 10 Gem');
   assert.equal(gradeLabel('cgc', 11), 'CGC Pristine 10');
 });
 
@@ -414,11 +410,11 @@ test('compute: custom fee replaces the published tier', () => {
   assert.equal(r.verdict, 'grade');
 });
 
-test('compute: results cover all four companies at once', () => {
+test('compute: results cover all three companies at once', () => {
   const r = compute(state({ fl: 55, ft: 50 }));
   assert.deepEqual(
     r.allCompanies.map((c) => `${c.company}:${c.strict?.grade}`),
-    ['psa:10', 'bgs:9.5', 'sgc:10 Gem', 'cgc:Gem Mint 10'],
+    ['psa:10', 'bgs:9.5', 'cgc:Gem Mint 10'],
   );
 });
 
@@ -478,5 +474,10 @@ test('decodeState drops a tier id that belongs to another company', () => {
 
 test('decodeState only keeps graded values the selected company has a grade for', () => {
   assert.deepEqual(decodeState('co=psa&v11=900&v10=500').values, { 10: 500 });
-  assert.deepEqual(decodeState('co=sgc&v11=900&v10=500').values, { 11: 900, 10: 500 });
+  assert.deepEqual(decodeState('co=cgc&v11=900&v10=500').values, { 11: 900, 10: 500 });
+});
+
+test('decodeState falls back to the default company for one that is not offered', () => {
+  assert.equal(decodeState('co=sgc').co, DEFAULT_STATE.co);
+  assert.deepEqual(COMPANY_IDS, ['psa', 'bgs', 'cgc']);
 });

@@ -4,16 +4,16 @@
  * Pure functions only: no DOM, no imports. The page script, the build-time
  * worked examples, and the tests all call the same code.
  *
- * Tier numbers are a shared ladder so the four companies can be compared:
+ * Tier numbers are a shared ladder so the three companies can be compared:
  * 11 = "pristine" (above gem mint), 10 = gem mint, 9 = mint, 8 = NM-MT, down to 1.
  * PSA has no tier 11.
  */
 
 export const CHECKED_ON = '5 Dec 2026';
 
-export type CompanyId = 'psa' | 'bgs' | 'sgc' | 'cgc';
+export type CompanyId = 'psa' | 'bgs' | 'cgc';
 
-export const COMPANY_IDS: CompanyId[] = ['psa', 'bgs', 'sgc', 'cgc'];
+export const COMPANY_IDS: CompanyId[] = ['psa', 'bgs', 'cgc'];
 
 export interface CenteringStandard {
   tier: number;
@@ -55,7 +55,6 @@ export interface Company {
   tiers: FeeTier[];
   feesSource: { name: string; url: string; status: string };
   /** True when we could not read the company's own page on the check date. */
-  unverified?: boolean;
 }
 
 export const COMPANIES: Record<CompanyId, Company> = {
@@ -173,43 +172,6 @@ export const COMPANIES: Record<CompanyId, Company> = {
       url: 'https://www.beckett.com/grading',
       status: `checked on ${CHECKED_ON}`,
     },
-  },
-  sgc: {
-    id: 'sgc',
-    name: 'SGC',
-    short: 'SGC',
-    topTier: 11,
-    centeringRole: 'grade',
-    standards: [
-      { tier: 11, grade: '10 Pristine', front: 50, back: null },
-      { tier: 10, grade: '10 Gem', front: 55, back: null },
-      { tier: 9, grade: '9', front: 60, back: null },
-      { tier: 8, grade: '8', front: 65, back: null },
-      { tier: 7, grade: '7', front: 70, back: null },
-      { tier: 6, grade: '6', front: 75, back: null },
-      { tier: 5, grade: '5', front: 80, back: null },
-      { tier: 4, grade: '4', front: 85, back: null },
-      { tier: 3, grade: '3', front: 90, back: null },
-      { tier: 2, grade: '2', front: 90, back: null },
-    ],
-    standardsSource: {
-      name: 'SGC grading scale',
-      url: 'https://gosgc.com/card-grading/scale',
-      status: `not readable on ${CHECKED_ON}; figures as reported from SGC's page by independent readers in Sep-Oct 2026`,
-    },
-    tiers: [
-      { id: 'standard-1500', name: 'Standard, value up to $1,500', fee: 50, maxValue: 1500, turnaround: '40+ business days' },
-      { id: 'standard-3500', name: 'Standard, value up to $3,500', fee: 85, maxValue: 3500, turnaround: '40+ business days' },
-      { id: 'expedited-3500', name: 'Expedited, value up to $3,500', fee: 150, maxValue: 3500, turnaround: '2-3 business days' },
-      { id: 'expedited-7500', name: 'Expedited, value up to $7,500', fee: 250, maxValue: 7500, turnaround: '2-3 business days' },
-      { id: 'expedited-20000', name: 'Expedited, value up to $20,000', fee: 500, maxValue: 20000, turnaround: '2-3 business days' },
-    ],
-    feesSource: {
-      name: 'SGC services and pricing',
-      url: 'https://gosgc.com/card-grading/services-pricing',
-      status: `not readable on ${CHECKED_ON}; figures as reported from SGC's page by independent trackers on 23 and 30 Nov 2026`,
-    },
-    unverified: true,
   },
   cgc: {
     id: 'cgc',
@@ -457,10 +419,6 @@ export function gradeLabel(companyId: CompanyId, tier: number): string {
   if (companyId === 'bgs') {
     if (t === 11) return 'BGS 10 Pristine';
     if (t === 10) return 'BGS 9.5';
-  }
-  if (companyId === 'sgc') {
-    if (t === 11) return 'SGC 10 Pristine';
-    if (t === 10) return 'SGC 10 Gem';
   }
   if (companyId === 'cgc') {
     if (t === 11) return 'CGC Pristine 10';

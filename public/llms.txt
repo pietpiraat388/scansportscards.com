@@ -34,4 +34,4 @@ Key facts:
 
 ## Tools
 
-- [Is my card worth grading? Calculator](https://scansportscards.com/card-grading-calculator): free card centering and grading profit calculator with PSA, BGS, SGC, and CGC centering standards and fees, profit or loss per grade, break-even value, and a shareable link
+- [Is my card worth grading? Calculator](https://scansportscards.com/card-grading-calculator): free card centering and grading profit calculator with PSA, BGS, and CGC centering standards and fees, profit or loss per grade, break-even value, and a shareable link
