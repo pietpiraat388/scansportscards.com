@@ -3,12 +3,14 @@ import { guides, relatedByPath } from '../data';
 
 interface Props {
   current: string;
+  /** Explicit picks for pages that are not guides. */
+  paths?: string[];
 }
 
-const { current } = Astro.props;
+const { current, paths } = Astro.props;
 
 const byPath = Object.fromEntries(guides.map((g) => [g.path, g]));
-const picks = (relatedByPath[current] ?? guides.filter((g) => g.path !== current).slice(0, 3).map((g) => g.path))
+const picks = (paths ?? relatedByPath[current] ?? guides.filter((g) => g.path !== current).slice(0, 3).map((g) => g.path))
   .map((path) => byPath[path])
   .filter(Boolean);
 ---
