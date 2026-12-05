@@ -73,7 +73,7 @@ export const guides: Guide[] = [
       {
         h2: 'Condition and grading',
         paras: [
-          'Condition can multiply or destroy value. Collectors look at corners, edges, surface, and centering. PSA, BGS, and SGC score cards from 1 to 10 and seal them in slabs. The same card in worn shape can be a small fraction of its top-grade price. See <a href="/sports-card-grading#grading-cost">how much grading costs</a> before you spend a submission fee.',
+          'Condition can multiply or destroy value. Collectors look at corners, edges, surface, and <a href="/card-grading-calculator#centering-standards">centering</a>. PSA, BGS, and SGC score cards from 1 to 10 and seal them in slabs. The same card in worn shape can be a small fraction of its top-grade price. See <a href="/sports-card-grading#grading-cost">how much grading costs</a> before you spend a submission fee.',
         ],
       },
       {
@@ -334,7 +334,7 @@ export const guides: Guide[] = [
         list: {
           items: [
             '<strong>Sell</strong> when the current price meets your goal, especially around a career peak.',
-            '<strong>Grade</strong> when a card is valuable and clean enough that a certified grade would beat the fee. See <a href="/sports-card-grading">sports card grading</a>.',
+            '<strong>Grade</strong> when a card is valuable and clean enough that a certified grade would beat the fee. See <a href="/sports-card-grading">sports card grading</a>, or check one card with the <a href="/card-grading-calculator">card grading calculator</a>.',
             '<strong>Keep</strong> and track. CardSense updates a collection total so you can decide later with fresh comps.',
           ],
         },
@@ -430,6 +430,7 @@ export const guides: Guide[] = [
       {
         q: 'Is it worth grading a card worth $20?',
         a: 'Usually no. If a card sells raw for about $20, even a cheap open tier plus shipping often eats the spread, and a mid grade can leave you behind the raw price. Grade when a realistic graded sold price, minus fee and shipping, clearly beats the raw sold price.',
+        learnMore: { href: '/card-grading-calculator', label: 'Check a card with the grading calculator' },
       },
     ],
     sections: [
@@ -455,6 +456,7 @@ export const guides: Guide[] = [
           'Grading only pays when the graded sale price, minus the fee and shipping, clearly beats the raw sale price. Check what the card sells for raw, then what it sells for in the grade you honestly expect. Most modern base cards and junk-wax commons don\'t clear that bar.',
         paras: [
           'Take the recent sold price of the card raw. Take the recent sold price of the same card in the grade you honestly expect. Subtract the grading fee and shipping. If there is not a clear margin, keep it raw. Grading a junk-wax common almost never pays.',
+          'To run those numbers for one card, use the <a href="/card-grading-calculator">is my card worth grading calculator</a>. It turns your centering measurements into a likely grade range and shows the profit or loss at each grade.',
         ],
         cta: {
           title: 'Price the card raw first',
