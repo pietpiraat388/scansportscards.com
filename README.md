@@ -1,7 +1,7 @@
 # ScanSportsCards.com
 
 Marketing and SEO website for CardSense: Sports Card Scanner (iOS).
-Built with Astro as a fully static site with zero client-side JavaScript.
+Built with Astro as a fully static site. The only client-side JavaScript is the calculator on `/card-grading-calculator`.
 
 - Live domain: https://scansportscards.com
 - App Store: https://apps.apple.com/app/id6757801294
@@ -25,6 +25,7 @@ Built with Astro as a fully static site with zero client-side JavaScript.
 | `/baseball-card-scanner` | Scan baseball cards from a photo |
 | `/football-card-scanner` | Scan NFL cards from a photo |
 | `/basketball-card-scanner` | Scan NBA cards from a photo |
+| `/card-grading-calculator` | Free tool: centering, likely grade, and profit per grade for PSA, BGS, SGC, CGC |
 
 ## SEO / GEO
 
@@ -42,4 +43,6 @@ Built with Astro as a fully static site with zero client-side JavaScript.
 | `npm run dev` | Start dev server at `localhost:4321` |
 | `npm run build` | Production build to `./dist/` |
 | `npm run preview` | Preview the production build |
+| `npm test` | Unit tests for the calculator math (`node --test`, no extra dependencies) |
+| `npm run check` | Tests, production build, then `scripts/validate-site.mjs` |
 | `node scripts/generate-images.mjs` | Regenerate favicons and OG images from `src/assets/app-icon.png` |
