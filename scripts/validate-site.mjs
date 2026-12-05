@@ -179,9 +179,12 @@ if (!(await exists(join(dist, 'robots.txt')))) fail('robots.txt missing');
 else ok('robots.txt present');
 
 const usedImages = new Set();
+// Tool pages are web apps, not articles: they carry WebApplication schema and no feature image.
+const toolPages = ['card-grading-calculator'];
+const isToolPage = (f) => toolPages.some((slug) => f.slice(dist.length) === `/${slug}/index.html`);
 const guidePages = htmlFiles.filter((f) => {
   const rel = f.slice(dist.length);
-  return rel !== '/index.html' && !rel.endsWith('/404.html') && rel.endsWith('/index.html');
+  return rel !== '/index.html' && !rel.endsWith('/404.html') && rel.endsWith('/index.html') && !isToolPage(f);
 });
 for (const page of guidePages) {
   const slug = page.slice(dist.length).replace(/^\//, '').replace(/\/index\.html$/, '');
@@ -210,6 +213,44 @@ for (const page of guidePages) {
   }
 }
 ok(`${guidePages.length} guides have unique landscape feature images wired to hero/OG/Twitter/Article`);
+
+for (const slug of toolPages) {
+  const file = join(dist, slug, 'index.html');
+  if (!(await exists(file))) {
+    fail(`tool page /${slug} missing from dist`);
+    continue;
+  }
+  const html = await readFile(file, 'utf8');
+  const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) =>
+    JSON.parse(m[1]),
+  );
+  for (const type of ['WebApplication', 'FAQPage', 'BreadcrumbList']) {
+    if (!blocks.some((b) => b['@type'] === type)) fail(`${slug} missing ${type} JSON-LD`);
+  }
+  const app = blocks.find((b) => b['@type'] === 'WebApplication');
+  if (app && app.url !== `${site}/${slug}`) fail(`${slug} WebApplication.url ${app.url}`);
+  const faq = blocks.find((b) => b['@type'] === 'FAQPage');
+  const faqHtml = html.slice(html.indexOf('<div class="faq"'));
+  const shown = [...faqHtml.matchAll(/<summary>([^<]+)<\/summary>/g)].map((m) => decode(m[1].trim()));
+  const names = faq ? faq.mainEntity.map((q) => q.name) : [];
+  if (shown.length !== names.length) fail(`${slug} FAQ count HTML ${shown.length} vs JSON-LD ${names.length}`);
+  for (let i = 0; i < names.length; i += 1) {
+    if (shown[i] !== names[i]) fail(`${slug} FAQ mismatch: HTML "${shown[i]}" vs JSON-LD "${names[i]}"`);
+  }
+  const canon = html.match(/<link rel="canonical" href="([^"]+)"/);
+  if (!canon || canon[1] !== `${site}/${slug}`) fail(`${slug} canonical ${canon?.[1]}`);
+  const og = html.match(/property="og:image" content="([^"]+)"/);
+  if (!og || !(await exists(join(dist, new URL(og[1]).pathname.replace(/^\//, ''))))) fail(`${slug} og:image missing`);
+  if (!locs.includes(`${site}/${slug}`)) fail(`sitemap missing ${site}/${slug}`);
+  if (!homeHtml.includes(`href="/${slug}"`)) fail(`homepage does not link /${slug}`);
+  const linkers = [];
+  for (const other of guidePages) {
+    const body = (await readFile(other, 'utf8')).split('<footer')[0];
+    if (body.includes(`href="/${slug}`)) linkers.push(other.slice(dist.length));
+  }
+  if (linkers.length === 0) fail(`no guide links to /${slug} in its body`);
+  ok(`tool /${slug}: WebApplication + FAQPage + BreadcrumbList, FAQ ${names.length} match, canonical, og:image, sitemap, ${linkers.length} in-body guide links`);
+}
 
 if (failed) {
   console.error(`\n${failed} failure(s)`);

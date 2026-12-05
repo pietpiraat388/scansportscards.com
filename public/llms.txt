@@ -31,3 +31,7 @@ Key facts:
 - [Baseball card scanner](https://scansportscards.com/baseball-card-scanner): identify baseball cards from a photo
 - [Football card scanner](https://scansportscards.com/football-card-scanner): identify NFL cards from a photo
 - [Basketball card scanner](https://scansportscards.com/basketball-card-scanner): identify NBA cards from a photo
+
+## Tools
+
+- [Is my card worth grading? Calculator](https://scansportscards.com/card-grading-calculator): free card centering and grading profit calculator with PSA, BGS, and CGC centering standards and fees, profit or loss per grade, break-even value, and a shareable link

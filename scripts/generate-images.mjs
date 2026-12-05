@@ -86,6 +86,7 @@ const pages = [
   ['sports-card-grading', 'Sports Card Grading', 'PSA, BGS & SGC - and when it pays'],
   ['best-sports-card-scanner-app', 'Best Sports Card Scanner App', 'CardSense, CollX, Ludex & StarSnap compared'],
   ['baseball-card-scanner', 'Baseball Card Scanner', 'Identify and value cards from a photo'],
+  ['card-grading-calculator', 'Is My Card Worth Grading?', 'Free centering and profit calculator'],
 ];
 
 for (const [slug, title, subtitle] of pages) {
