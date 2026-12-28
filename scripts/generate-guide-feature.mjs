@@ -17,7 +17,12 @@ function splitTitle(title, max = 22) {
   return [words.slice(0, mid).join(' '), words.slice(mid).join(' ')];
 }
 
-function featureSvg({ title, subtitle, c1, c2, motif, frameLeft = 136, siteY = 940 }) {
+// The corner marks on the left stand at x 40: further right they run through the text column at x 88.
+const FRAME_LEFT = 40;
+// Below 1000 px the site crops these images to 16:9, which leaves y 80 to 944 in view.
+const SITE_Y = 850;
+
+function featureSvg({ title, subtitle, c1, c2, motif }) {
   const lines = splitTitle(title);
   const titleSpans = lines
     .map((l, i) => `<tspan x="88" dy="${i === 0 ? 0 : 70}">${esc(l)}</tspan>`)
@@ -34,15 +39,15 @@ function featureSvg({ title, subtitle, c1, c2, motif, frameLeft = 136, siteY = 9
   <g stroke="#ffffff" stroke-opacity="0.35" stroke-width="12" fill="none" stroke-linecap="round">
     <path d="M 1400 120 h -80 M 1400 120 v 80"/>
     <path d="M 1400 900 h -80 M 1400 900 v -80"/>
-    <path d="M ${frameLeft} 120 h 80 M ${frameLeft} 120 v 80"/>
-    <path d="M ${frameLeft} 900 h 80 M ${frameLeft} 900 v -80"/>
+    <path d="M ${FRAME_LEFT} 120 h 80 M ${FRAME_LEFT} 120 v 80"/>
+    <path d="M ${FRAME_LEFT} 900 h 80 M ${FRAME_LEFT} 900 v -80"/>
   </g>
   ${motif}
   <text x="88" y="200" font-family="Helvetica, Arial, sans-serif" font-size="36" font-weight="bold" fill="#CFE0FF">CardSense</text>
   <text x="88" y="248" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#9FC0FF">Sports Card Scanner</text>
   <text x="88" y="${titleY}" font-family="Helvetica, Arial, sans-serif" font-size="64" font-weight="bold" fill="#ffffff">${titleSpans}</text>
   <text x="88" y="${titleY + (lines.length > 1 ? 70 : 0) + 64}" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#CFE0FF">${esc(subtitle)}</text>
-  <text x="88" y="${siteY}" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#9FC0FF">scansportscards.com</text>
+  <text x="88" y="${SITE_Y}" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#9FC0FF">scansportscards.com</text>
 </svg>`;
 }
 
@@ -91,10 +96,6 @@ const pages = [
     c1: '#0A1A33',
     c2: '#1F6B3A',
     motif: cardMotif,
-    // The default 136 runs the corner mark through the CardSense wordmark at x 88.
-    frameLeft: 40,
-    // The phone layout crops the image to 16:9, which cuts through a line at 940.
-    siteY: 850,
   },
   {
     slug: 'rookie-card-values',
@@ -143,8 +144,6 @@ const pages = [
     c1: '#0A1A33',
     c2: '#0B3BD6',
     motif: gradingMotif,
-    frameLeft: 40,
-    siteY: 850,
   },
 ];
 
