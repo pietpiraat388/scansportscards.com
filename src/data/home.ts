@@ -152,9 +152,14 @@ export const home = {
   },
   faqTitle: 'Questions collectors ask before they download',
   cta: {
-    title: 'Point the camera at a card. Know what it is and what it sold for.',
-    text: 'CardSense identifies the player, team, year, set, card number, and rarity, then shows an estimated value based on recent eBay sales. Free to download on iPhone.',
-    note: 'Free download · iPhone · baseball, basketball, football, hockey, and soccer',
+    title: 'Point the camera at a card. Know what it is and what it\'s worth.',
+    text: 'CardSense identifies the player, team, year, set, card number, and rarity, then shows an estimated value.',
+    points: [
+      'Baseball, basketball, football, hockey, and soccer',
+      'Live eBay listings to compare asking prices',
+      'Folders and a total value for your collection',
+    ],
+    note: 'Free to download. Premium unlocks unlimited scans and full market details.',
   },
 };
 

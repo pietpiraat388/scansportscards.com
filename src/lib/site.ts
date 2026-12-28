@@ -7,6 +7,15 @@ export const SITE_NAME = APP.name;
 export const SITE_SHORT = APP.shortName;
 export const SITE_URL = APP.siteUrl;
 export const APP_STORE_URL = APP.appStoreUrl;
+
+/** Places App Store Connect counts separately. Renaming one starts its numbers at zero. */
+export type AppPlacement = 'ssc-kop' | 'ssc-opening' | 'ssc-vak' | 'ssc-sectie' | 'ssc-qr' | 'ssc-banner';
+
+export const campaignParams = (placement: AppPlacement) => `pt=${APP.providerToken}&ct=${placement}`;
+
+export const campaignUrl = (placement: AppPlacement) =>
+  `https://apps.apple.com/app/apple-store/id${APP.appStoreId}?${campaignParams(placement)}&mt=8`;
+
 export const DEVELOPER = APP.developer;
 export const APP_STORE_ID = APP.appStoreId;
 

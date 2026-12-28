@@ -2,6 +2,7 @@
 import BaseLayout from './BaseLayout.astro';
 import Faq from '../components/Faq.astro';
 import Cta from '../components/Cta.astro';
+import AppButton from '../components/AppButton.astro';
 import RelatedGuides from '../components/RelatedGuides.astro';
 import GuideBody from '../components/GuideBody.astro';
 import {
@@ -11,7 +12,7 @@ import {
   SITE_URL,
 } from '../lib/site';
 import type { Guide } from '../data/types';
-import { guides } from '../data';
+import { APP, guides } from '../data';
 
 interface Props {
   guide: Guide;
@@ -69,7 +70,7 @@ const schema = [
   schema={schema}
 >
   <article>
-    <header class="article-hero">
+    <header class="article-hero article-hero--guide">
       <div class="wrap">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <ol>
@@ -84,6 +85,10 @@ const schema = [
         <p class="eyebrow">{guide.eyebrow}</p>
         <h1>{guide.title}</h1>
         <p class="lede">{guide.lede}</p>
+        <div class="app-get">
+          <AppButton placement="ssc-opening" />
+          <p>Free to download. Needs iOS {APP.minOs} or later.</p>
+        </div>
         <img
           class="article-hero__image"
           src={guide.featureImage.src}
