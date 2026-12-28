@@ -4,7 +4,7 @@ Layout change on all pages. No title tag, meta description, H1, URL, canonical, 
 
 ## What changed
 
-- All 19 guides (`GuideLayout`): the opening has a `Get CardSense for iPhone` button and the line `Free to download. Needs iOS 18.2 or later.` From 1000 px wide the text sits on the left and the photo on the right. On smaller screens the button sits above the photo, which is cropped to 16:9.
+- Every guide (`GuideLayout`): the opening has a `Get CardSense for iPhone` button and the line `Free to download. Needs iOS 18.2 or later.` From 1000 px wide the text sits on the left and the photo on the right. On smaller screens the button sits above the photo, which is cropped to 16:9.
 - Callout in the guide text and on `/card-grading-calculator`: same title and text, but the text link `Download CardSense free on the App Store` became the same button.
 - App section at the end of every page except the 404:
   - Old H2: `Point the camera at a card. Know what it is and what it sold for.`
