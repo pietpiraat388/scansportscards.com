@@ -64,7 +64,7 @@ export interface Guide {
 
 export interface Screenshot {
   id: number;
-  /** Matches `src/assets/screenshot-N.png` (filename order, not App Store display order). */
+  /** Matches `src/assets/screenshot-N.png`, numbered in App Store display order. */
   file: `screenshot-${number}.png`;
   alt: string;
   caption: string;

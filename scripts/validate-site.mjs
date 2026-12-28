@@ -171,6 +171,17 @@ for (const loc of requiredLocs) {
 }
 ok(`sitemap ${locs.length} locs exist on disk`);
 
+for (const [, loc, lastmod] of sm.matchAll(/<url><loc>([^<]+)<\/loc>(?:<lastmod>([^<]+)<\/lastmod>)?/g)) {
+  if (!lastmod) {
+    fail(`sitemap ${loc} has no lastmod`);
+    continue;
+  }
+  const page = await readFile(locToFile(loc), 'utf8');
+  const modified = (page.match(/"dateModified":"([^"]+)"/) || [])[1];
+  if (modified && !lastmod.startsWith(modified)) fail(`sitemap ${loc} lastmod ${lastmod} differs from page dateModified ${modified}`);
+}
+ok('sitemap lastmod matches dateModified on each page');
+
 const astroCfg = await readFile(join(root, 'astro.config.mjs'), 'utf8');
 const vercelCfg = await readFile(join(root, 'vercel.json'), 'utf8');
 if (!astroCfg.includes("'/sitemap.xml'")) fail('astro.config.mjs missing /sitemap.xml redirect');

@@ -2,18 +2,19 @@ import { APP } from './app';
 import type { FaqEntry, Screenshot } from './types';
 
 export const home = {
+  dateModified: '2026-12-28',
   title: 'Sports Card Scanner App for iPhone | CardSense',
   description:
-    'Free sports card scanner for iPhone. Snap a baseball, basketball, football, hockey or soccer card to identify it and see its value from recent eBay sales.',
+    'Free sports card scanner for iPhone. Snap a baseball, basketball, football, hockey or soccer card to identify it, see its value and compare eBay listings.',
   ogImage: '/og/home.png',
   hero: {
     eyebrow: 'iPhone app for card collectors',
     h1: 'Sports Card Scanner App: Identify Any Card and Its Value',
-    lede: 'Snap a photo of any baseball, basketball, football, hockey, or soccer card. CardSense reads the player, team, year, set, card number, and rarity, then shows an estimated value from recent eBay sales.',
+    lede: 'Snap a photo of any baseball, basketball, football, hockey, or soccer card. CardSense reads the player, team, year, set, card number, and rarity, then shows an estimated value and active eBay listings to compare.',
     note: 'Free · iPhone · iOS 18.2+',
     stats: [
-      { value: APP.collectorsClaim, label: 'collectors on the listing' },
-      { value: APP.cardTypesClaim, label: 'card types in training' },
+      { value: '1 photo', label: 'to identify a card' },
+      { value: `${APP.languageCount} languages`, label: 'in the app' },
       { value: '5 sports', label: 'baseball to soccer' },
     ],
   },
@@ -21,13 +22,13 @@ export const home = {
     eyebrow: 'Sports card scanner',
     h2: 'What a sports card scanner does',
     answer:
-      'A sports card scanner is an app that identifies a trading card from a photo and estimates its value. CardSense, a free iPhone app, reads the player, team, year, set and card number, then shows a value built from recent eBay sales, with the range, demand and price history. You can save each card to a collection.',
+      'A sports card scanner is an app that identifies a trading card from a photo and estimates its value. CardSense, a free iPhone app, reads the player, team, year, set and card number, then shows an estimated value. It also lists active eBay listings of comparable cards, with an indicative asking price and the price range. You can save each card to a collection.',
   },
   download: {
     eyebrow: 'Download',
     h2: 'Get the sports card scanner app',
-    text: 'CardSense is free on the App Store. A premium unlock inside the app adds unlimited scans and full market details.',
-    note: 'iPhone · iOS 18.2 or later · about 34 MB',
+    text: 'CardSense is free on the App Store. A premium upgrade inside the app adds unlimited scans and your full collection.',
+    note: `iPhone · iOS 18.2 or later · about ${APP.fileSize}`,
   },
   how: {
     eyebrow: 'How it works',
@@ -36,7 +37,7 @@ export const home = {
     steps: [
       {
         h3: 'Snap a photo',
-        p: 'Use the camera or pick a picture from your library. The scan frame finds the card. Retake or choose another if the crop is off.',
+        p: 'Use the camera or pick a picture from your library. Line the card up in the scan frame. Retake or choose another if the crop is off.',
       },
       {
         h3: 'Confirm, then identify',
@@ -44,19 +45,19 @@ export const home = {
       },
       {
         h3: 'See the market value',
-        p: 'Estimates come from recent eBay sales: a point value, the range, demand, and a price history chart. Save the card to your collection when you want a running total.',
+        p: 'You get an estimated value first. The market section then lists active eBay listings with an indicative asking price and the range. Save the card to your collection when you want a running total.',
       },
     ],
   },
   prices: {
     eyebrow: 'Sports card prices',
-    h2: 'Prices from sold eBay listings, not wishful asks',
-    lede: 'A listing price is what a seller hopes for. CardSense builds its estimate from recent eBay sales of the same card, so you see what buyers actually paid.',
+    h2: 'An estimated value, with live eBay listings beside it',
+    lede: 'CardSense estimates what a card is worth, then shows active eBay listings of comparable cards. Those are asking prices, so check sold listings on eBay before you buy or sell.',
     bullets: [
-      'Average, median, and full price range per card',
-      'Price history charts that show how the number moved',
-      'Sales velocity, demand, and volatility on the market data screen',
-      'Recent sold comps listed under the estimate',
+      'Estimated value for the card you scanned',
+      'Indicative asking price and price range from active eBay listings',
+      'Number of matches and match quality, so you know how much to trust the range',
+      'Comparable listings you can sort from high to low',
     ],
     moreHref: '/sports-card-prices',
     moreLabel: 'guide to checking sports card prices',
@@ -64,18 +65,18 @@ export const home = {
   collection: {
     eyebrow: 'Collection and value tracking',
     h2: 'A digital card vault with a live total',
-    lede: 'Every scan can go into your collection. Totals update when the estimates do, so you are not maintaining a stale spreadsheet.',
+    lede: 'Every scan can go into your collection. The total adds up the values of your saved cards, so you are not maintaining a stale spreadsheet.',
     bullets: [
-      'Unlimited saved cards and an automatic collection total',
+      'An automatic collection total, with a chart of its value over time',
       'Folders by team, sport, player, or rarity. One card can sit in more than one folder',
       'Notes and condition labels per card',
-      'Search by player, team, or year, plus month-over-month growth',
+      'Search by player, team, or year, and filter by sport',
     ],
   },
   screenshots: {
     eyebrow: 'Inside the app',
     h2: 'The sports card scanner app, screen by screen',
-    lede: 'These are the App Store screenshots: scan frame, confirm, details, market data, vault, and folders.',
+    lede: 'These are the App Store screenshots: scan frame, card result, collection value, market data, folders, card details, share image, and sports.',
   },
   features: {
     eyebrow: 'Features',
@@ -84,23 +85,23 @@ export const home = {
     items: [
       {
         h3: 'Smart identification',
-        p: `AI trained on ${APP.cardTypesClaim} card types from Topps, Panini, Upper Deck, and more. One photo returns player, team, year, set, and card number.`,
+        p: `Scan cards from ${APP.brands.join(', ')}, and more. One photo returns player, team, year, set, and card number.`,
       },
       {
         h3: 'Rookies, parallels, and autos',
-        p: 'Recognizes rookies, inserts, parallels, autographs, and memorabilia cards, plus variants, serial numbers, and condition grades.',
+        p: 'Recognizes rookies, inserts, parallels, autographs, and memorabilia cards, plus variants and serial numbers.',
       },
       {
         h3: 'Real-time market data',
-        p: 'Live pricing from recent eBay sales: average, median, range, and sales velocity.',
+        p: 'Active eBay listings of comparable cards, with an indicative asking price, the range, and the number of matches.',
       },
       {
-        h3: 'Price history charts',
-        p: 'See whether the last sales sit on a spike, a dip, or a steady climb.',
+        h3: 'Collection value chart',
+        p: 'See how the total value of your collection moves over time, and which cards carry it.',
       },
       {
         h3: 'Folders and collection vault',
-        p: 'Organize by team, sport, player, or rarity. Watch the total on every folder.',
+        p: 'Organize by team, sport, player, or rarity. See the value of every folder.',
       },
       {
         h3: 'Share a find',
@@ -136,7 +137,7 @@ export const home = {
       {
         emoji: '⚽',
         h3: 'Soccer cards',
-        html: 'Identify club and national-team issues, then track <a href="/soccer-card-values">soccer card values</a> as the market moves.',
+        html: 'Identify club and national-team issues, then check <a href="/soccer-card-values">soccer card values</a> as the market moves.',
       },
       {
         emoji: '📈',
@@ -163,66 +164,66 @@ export const home = {
   },
 };
 
-/** Filename order (src/assets), not App Store display order. Alts name the pixels. */
+/** App Store display order, same numbering as src/assets. Alts name the pixels. */
 export const screenshots: Screenshot[] = [
   {
     id: 1,
     file: 'screenshot-1.png',
-    alt: 'Sports card scanner scan frame around a basketball-style rookie card under the headline The #1 Sports Card Scanner',
+    alt: 'Sports card scanner camera screen with a scan frame around a hockey card and a Card identified label',
     caption: 'Scan frame around a card',
   },
   {
     id: 2,
     file: 'screenshot-2.png',
-    alt: 'Sports card scanner Confirm Card screen showing a 1986 Fleer Premier Michael Jordan basketball card, Retake, and Start Identification',
-    caption: 'Confirm the card, then identify',
+    alt: 'Sports card scanner result for a 2023 Prizm Silver basketball card with an estimated value of $248 and 12 eBay listings',
+    caption: 'Estimated value after a scan',
   },
   {
     id: 3,
     file: 'screenshot-3.png',
-    alt: 'Sports card scanner card detail for a Michael Jordan rookie with a gold Rookie Card badge, collection total, and a price history chart',
-    caption: 'Full details after a scan',
+    alt: 'Sports card scanner home screen with a collection value of $12,480, 47 cards, and a value chart',
+    caption: 'Collection value over time',
   },
   {
     id: 4,
     file: 'screenshot-4.png',
-    alt: 'Sports card scanner Market Data screen with a price chart, estimated value, demand, range, and recent eBay sales of 1986 Fleer 57',
-    caption: 'eBay comps and a price range',
+    alt: 'Sports card scanner Market data screen with an indicative asking price of $252, 12 matches, a $210 to $290 range, and comparable eBay listings',
+    caption: 'Active eBay listings and a price range',
   },
   {
     id: 5,
     file: 'screenshot-5.png',
-    alt: 'Sports card scanner collection vault with total value, search, filters, and rows for Jordan, Wembanyama, and Messi',
-    caption: 'Digital card vault',
+    alt: 'Sports card scanner collection screen with 47 cards, search, filters, and folders for rookies, football, and basketball',
+    caption: 'Digital card vault with folders',
   },
   {
     id: 6,
     file: 'screenshot-6.png',
-    alt: 'Sports card scanner overlay on a 1986 Fleer Michael Jordan card showing player name, price range, and demand',
-    caption: 'Player, range, and demand',
+    alt: 'Sports card scanner details with year, brand, card number, parallel, sport, team, and a rarity score',
+    caption: 'Specifications, player, and rarity',
   },
   {
     id: 7,
     file: 'screenshot-7.png',
-    alt: 'Sports card scanner folders screen with All Cards, Baseball, and Soccer totals',
-    caption: 'Folders by sport',
+    alt: 'Sports card scanner share image of a trading card with its estimated value',
+    caption: 'Share image for a pull',
   },
   {
     id: 8,
     file: 'screenshot-8.png',
-    alt: 'Sports card scanner premium screen reading Unlimited Scans and Full Market Details',
-    caption: 'Unlimited scans unlock',
+    alt: 'Sports card scanner sport picker with baseball, basketball, football, hockey, and soccer',
+    caption: 'Pick the sports you collect',
   },
 ];
 
 export const homeFaqs: FaqEntry[] = [
   {
     q: 'How do I scan a sports card?',
-    a: 'Open CardSense on iPhone, photograph the card or pick a photo from your library, confirm the crop, then start identification. The app returns the player, team, year, set, card number, and rarity, plus an estimated value from recent eBay sales.',
+    a: 'Open CardSense on iPhone, photograph the card or pick a photo from your library, confirm the crop, then start identification. The app returns the player, team, year, set, card number, and rarity, plus an estimated value and active eBay listings to compare.',
   },
   {
     q: 'Is the sports card scanner free?',
-    a: 'CardSense is free to download on the App Store. A premium unlock inside the app adds unlimited scans and full market details. The listing does not publish a free-tier scan cap.',
+    a: 'CardSense is free to download on the App Store. The free version includes a limited number of scans. A premium upgrade inside the app adds unlimited scans and your full collection.',
   },
   {
     q: 'Does it work on Android?',
@@ -230,12 +231,12 @@ export const homeFaqs: FaqEntry[] = [
   },
   {
     q: 'Where do the prices come from?',
-    a: 'Estimates are built from recent eBay sales of the same card. After a scan you see a point value plus the average, median, range, sales velocity, demand, and a price history chart. Treat that as a market snapshot, not an appraisal certificate.',
+    a: 'After a scan, CardSense shows an AI estimate of the card value. The market section lists active eBay listings of comparable cards, with an indicative asking price, the range, and the number of matches. Those are asking prices, not recent eBay sales, so check sold listings before you buy or sell. Treat the estimate as a market snapshot, not an appraisal certificate.',
     learnMore: { href: '/sports-card-prices', label: 'How to check sports card prices' },
   },
   {
     q: 'Does it identify parallels and autographs?',
-    a: 'Yes. The App Store listing says CardSense identifies rookies, inserts, parallels, autographs, and memorabilia cards, and that it can detect special variants, serial numbers, and condition grades. Always confirm the set line against the physical card.',
+    a: 'Yes. CardSense recognizes rookies, inserts, parallels, autographs, numbered cards, and memorabilia cards. Always confirm the set line against the physical card.',
   },
   {
     q: 'Which sports does it support?',

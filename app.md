@@ -1,6 +1,7 @@
 # CardSense: Sports Card Scanner - listing contract
 
-Source: iTunes lookup `id=6757801294&country=us` plus App Store product page, fetched 2026-08-26.
+Source: iTunes lookup `id=6757801294&country=us` plus App Store product page, fetched 2026-12-28.
+What the app shows was checked against version 1.2.0. Where the store text and the app differ, site copy follows the app: see "What the app shows" below.
 Live site: https://scansportscards.com (evolve in place; do not scaffold a sibling landing).
 
 ## Identity
@@ -8,7 +9,7 @@ Live site: https://scansportscards.com (evolve in place; do not scaffold a sibli
 | Field | Value |
 | --- | --- |
 | App name (`trackName`) | CardSense: Sports Card Scanner |
-| Subtitle | Value Guide, Price & Grading |
+| Subtitle | AI Grading, Value, Price Check |
 | Bundle ID | `com.parivee.cardlens` |
 | App Store ID | 6757801294 |
 | Site App Store URL (keep) | https://apps.apple.com/app/id6757801294 |
@@ -19,17 +20,17 @@ Live site: https://scansportscards.com (evolve in place; do not scaffold a sibli
 | Primary genre | Sports (`6004`) |
 | Genres | Sports, Reference |
 | Price | Free (`0.00` USD) |
-| Premium | In-app unlock: unlimited scans + full market details (screenshot 8) |
-| Version | 1.0.3 |
+| Premium | In-app subscription (weekly $6.99, annual $49.99 on the US product page). Say: unlimited scans and your full collection. The listing does not state the number of free scans. |
+| Version | 1.2.0 |
 | First released | 2026-01-20 |
-| Current version released | 2026-07-23 |
-| Release notes | This update contains stability improvements and general bug fixes. Improved design. |
+| Current version released | 2026-10-25 |
+| Release notes | All-new design made for collectors; more accurate card recognition; better eBay market prices; collection value chart, sorting and sport filter; now available in more languages |
 | Minimum OS | iOS 18.2 |
-| Size | 35,818,496 bytes (~34.2 MB) |
+| Size | 35,955,712 bytes (36 MB on the product page) |
 | Age rating | 4+ |
-| Languages | English (`EN`) |
-| Average rating | 4.38 |
-| Rating count | 29 (under 50: **skip `aggregateRating` in JSON-LD**) |
+| Languages | 13: English, Dutch, French, German, Italian, Japanese, Korean, Norwegian Bokmål, Polish, Portuguese, Spanish, Swedish, Traditional Chinese |
+| Average rating | 4.34 |
+| Rating count | 38 (under 50: **skip `aggregateRating` in JSON-LD**) |
 | iPad screenshots | none |
 | Platforms claimed | iPhone (product page: "Only for iPhone") |
 | Google Play (`com.parivee.cardlens`) | **404** |
@@ -40,11 +41,22 @@ Live site: https://scansportscards.com (evolve in place; do not scaffold a sibli
 
 ## Positioning (from listing + screenshot pixels)
 
-Tagline on screenshot 1: "The #1 Sports Card Scanner" / "Identify and Value in Seconds".
+Headline on screenshot 1: "Scan any card in seconds" / "Point your camera, CardSense identifies player, set and year."
 
-One-liner from the description: "Instantly identify any sports card with AI-powered precision."
+CardSense turns an iPhone camera into a card identifier and price checker. Snap a baseball, basketball, football, hockey, or soccer card; the app returns player, team, year, set, card number, rarity, and an estimated value, and lists active eBay listings of comparable cards. After the scan, cards go into a digital collection with folders, search, and a running total.
 
-CardSense turns an iPhone camera into a card identifier and price checker. Snap a baseball, basketball, football, hockey, or soccer card; the app returns player, team, year, set, card number, rarity, and an estimated market value built from recent eBay sales. After the scan, cards go into a digital collection with folders, search, and a running total.
+## What the app shows (rules for site copy)
+
+| Topic | True for 1.2.0 | Do not write |
+| --- | --- | --- |
+| Estimated value | An AI estimate for the scanned card. The app itself says to verify it with comparable listings. | "from recent eBay sales", "eBay-based estimate", "what it sold for" |
+| Market data | "Active eBay Listings": an "Indicative Asking Price", the range, the number of matches, match quality, and a sortable list of comparable listings. A notice appears when there are too few. | sold prices, sold comps, average or median of sales, sales velocity, demand, volatility |
+| Charts | A value chart for the whole collection. | a price history chart per card |
+| Condition | An AI estimate from the photo. Collectors can also record an official grade. | an official or guaranteed grade |
+| Free version | A limited number of scans. | unlimited saved cards, or a number of free scans |
+| Old claims | Gone from the listing since 1.2.0. | "10,000+ collectors", "5,000+ card types" |
+
+General advice to check sold listings on eBay is fine: it is about eBay, not about the app.
 
 ## Palette and type (from pixels)
 
@@ -57,134 +69,91 @@ Pulled from the App Store icon and marketing screenshots. The live site already 
 | Brand bright | `#2f7bff` | Highlights, CTA band |
 | Paper | `#ffffff` | Phone chrome, cards |
 | Ink | `#0a1a33` | UI copy |
-| Foil / rookie badge | `#a97b1f` | "ROOKIE CARD" pill on screenshot 2 |
+| Foil / rookie badge | `#a97b1f` | Site accent for rookie content |
 | Brand tint | `#e8efff` | Soft fills |
 
 Display type on the listing is a heavy rounded geometric sans (white on blue). Site uses Bricolage Grotesque for headlines, Inter for body, IBM Plex Mono for eyebrows and stat labels.
 
 ## Screenshot-derived features
 
-Read from `public/assets/full/screenshot-1.png` through `screenshot-8.png` (App Store **display** order = `screenshotUrls` array). These are marketing frames with giant captions, not cropped UI. The live gallery in `src/assets/` is the same set, numbered by original listing **filename** (1.jpg–8.jpg), which is a better walkthrough order than Apple's display order.
+Read from `public/assets/full/screenshot-1.png` through `screenshot-8.png`. The numbers follow the App Store display order (`screenshotUrls` array), and `src/assets/` uses the same numbers. These are marketing frames with captions, not cropped UI.
 
-| Display # | Listing file | Full asset | Site `src/assets` | Headline on the frame | What the pixels actually show |
-| --- | --- | --- | --- | --- | --- |
-| 1 | `1.jpg` | `screenshot-1.png` | `screenshot-1.png` | The #1 Sports Card Scanner | Gloved hand holding a basketball "SPORT CARD / ROOKIE LEGEND" card inside a white scan frame on a blue field. Five white stars. Quote: Identify and Value in Seconds. |
-| 2 | `3.jpg` | `screenshot-2.png` | `screenshot-3.png` | Get Full Card Details | Card detail for a 1986 Fleer Michael Jordan: estimated collection value $152,545 (+12.5%, 47 cards), gold **ROOKIE CARD** badge, Edit / Share, price-history chart ($142 up / $85 down). |
-| 3 | `5.jpg` | `screenshot-3.png` | `screenshot-5.png` | Build Your Digital Card Vault | Collection screen: total value $33.652, 12 cards, search by player/team/year, filters Team / Year / Value. Rows: Jordan Near Mint $15.000–$30.000, Wembanyama $40–$70, Messi $1.200–$2.500. |
-| 4 | `2.jpg` | `screenshot-4.png` | `screenshot-2.png` | Real-Time Card Detection | Confirm Card: 1986 Fleer Premier Jordan in a scan frame, Retake / Choose Another, **Start Identification**, tip to keep the card fully visible and well-lit. |
-| 5 | `4.jpg` | `screenshot-5.png` | `screenshot-4.png` | Track Market Trends & Prices | Market Data: price-history sparkline, estimated value **$6,841.30** based on 50 listings, Demand Rare, Range $5.2k–$30.0k, Volatility High, recent eBay sales of 1986 Fleer #57. |
-| 6 | `6.jpg` | `screenshot-6.png` | `screenshot-6.png` | Deep Insights for Every Card | Jordan card on a wood-grain board with overlays: Player/Athlete Michael Jordan, Range $5.2k–$30.0k, Demand Rare. |
-| 7 | `7.jpg` | `screenshot-7.png` | `screenshot-7.png` | Organize Cards Your Way | Folders: total value $21.152 across 3 folders. All Cards (12, $21.152), Baseball (11, $19.302), Soccer ($3.850). |
-| 8 | `8.jpg` | `screenshot-8.png` | `screenshot-8.png` | Unlock the Full Power of Scanning | Premium pitch: Unlimited Scans + Full Market Details, three hobby-style cards (swim, catcher, ballet) used as decoration. |
+| # | Headline on the frame | What the pixels actually show |
+| --- | --- | --- |
+| 1 | Scan any card in seconds | Scan card camera screen: a hockey card inside the scan frame, "Frame card in the center guide", a "Card identified" label. |
+| 2 | Know what it's worth | Card result for a 2023 Prizm Silver basketball card #241: estimated value $248, 12 eBay listings, range $210 to $290. |
+| 3 | Track your collection's value | Home screen: collection value $12,480 (+8.2%), 47 cards, value chart. |
+| 4 | Live market prices | Market data: indicative asking price $252, 12 matches, range $210 to $290, quality High, comparable listings sorted high to low. |
+| 5 | Organize folders & sets | Collection: 47 cards, $12.4k, 6 folders, search, filters, folders for Rookies, Football, Basketball, and Wishlist. |
+| 6 | Every detail, explained | Specifications (year, brand, number, parallel, sport, team), player, rarity score 7.8 Rare, save to folder. |
+| 7 | Share your best pulls | Share image of a card with its estimated value. |
+| 8 | Every sport you collect | Sport picker with the supported sports. |
 
-Visible product facts the copy may use (they appear on screen):
+Players, prices and totals in these frames are mock values. Do not treat them as live data.
 
-- Camera or photo-library identification, with a confirm step before "Start Identification".
-- Player, set, card number, rookie badge, edit, and share on the detail screen.
-- eBay-based estimates: average-style point value, range, demand, volatility, recent sales list, price-history chart.
-- Collection totals, month-added count, search, filters, condition labels (Near Mint), per-card value ranges.
-- Custom folders by sport with per-folder totals; one card can sit in more than one folder (listing text).
-- Free download with a premium unlock for unlimited scans and full market details.
+## Other listing claims
 
-Do not treat the "$152,545 collection" or "$6,841.30" figures as live user data. They are screenshot mock values.
-
-## Feature groups (from the App Store description)
-
-### Smart identification
-
-- AI trained on 5,000+ card types from Topps, Panini, Upper Deck, and more
-- Identifies rookies, inserts, parallels, autographs, and memorabilia cards
-- Detects special variants, serial numbers, and condition grades
-- Works with photos from the camera or the photo library
-
-### Real-time market data
-
-- Live pricing powered by recent eBay sales
-- Average, median, and price ranges
-- Sales velocity to spot market trends
-- Price history charts showing value changes over time
-
-### Collection management
-
-- Save unlimited cards to a digital collection
-- Custom folders organized by team, sport, player, or rarity
-- Assign cards to multiple folders simultaneously
-- Total collection value with automatic updates
-
-### Valuable insights
-
-- Collection growth month-over-month
-- Most valuable cards at a glance
-- Personal notes and condition assessments
-- Full-text search across the entire collection
-
-### Share your finds
-
-- Generate social media cards
-- Share to Instagram, Twitter, and more
-- Professional layouts with card details and value
-
-## Other claims made in the listing (safe to reuse)
-
-- "Join 10,000+ collectors who trust CardSense to identify and organize their sports card collections."
 - Supported sports: baseball, basketball, football, hockey, soccer
-- Card brands mentioned: Topps, Panini, Upper Deck
-- Use cases: seasoned collectors tracking a portfolio, and people who "just discovered cards in the attic"
-- "No more endless Google searches or forum posts - get accurate identification and fair market values in seconds."
+- Card brands mentioned: Topps, Panini, Upper Deck, Bowman, Prizm
+- Recognizes rookies, inserts, parallels, autographs, numbered and memorabilia cards
+- Folders by team, sport, player, set or rarity; one card can sit in multiple folders
+- Share images with card details and value
+- Use cases: seasoned collectors, and people who "just found a box of old cards in the attic"
 
 ## Asset manifest
 
-High-res originals rewritten from mzstatic (`512x512bb.jpg` → `1024x1024bb.png`; `320x480bb.jpg` → `1284x2282bb.png`, served as 1054×2282). Gallery JPEGs via `sips -Z 1386` quality 80 (shot 8 at 72 to stay under 200 KB).
+Originals from mzstatic at 1320×2868. Resize with sharp: 1054 wide for `full`, 640 wide JPEG quality 80 for `gallery`.
 
 | Role | Path | Format / size |
 | --- | --- | --- |
 | Icon original | `public/assets/full/app-icon.png` | PNG 1024×1024 |
-| Screenshots original | `public/assets/full/screenshot-1.png` … `screenshot-8.png` | PNG 1054×2282 (display order) |
-| Gallery JPEGs | `public/assets/gallery/screenshot-1.jpg` … `screenshot-8.jpg` | JPEG 640×1386, all ≤200 KB |
-| Site gallery (Astro) | `src/assets/screenshot-1.png` … `screenshot-8.png` | PNG 1242×2688, filename order. Keep these: they are already wired and processed to WebP. |
+| Screenshots original | `public/assets/full/screenshot-1.png` … `screenshot-8.png` | PNG 1054×2290 (display order) |
+| Gallery JPEGs | `public/assets/gallery/screenshot-1.jpg` … `screenshot-8.jpg` | JPEG 640×1391, all ≤100 KB |
+| Site gallery (Astro) | `src/assets/screenshot-1.png` … `screenshot-8.png` | PNG 1320×2868, display order. Processed to WebP at build time. |
 | Site icon | `src/assets/app-icon.png` | PNG 1024×1024 |
 | OG images | `public/og/*.png` | 1200×630, generated from the icon |
 
 ## Original App Store description (verbatim)
 
-Instantly identify any sports card with AI-powered precision.
+Quoted as published on 2026-12-28. Two lines under "PRICE CHECK WITH REAL MARKET DATA" and one in the intro mention recent eBay sales or averages. The app shows active listings, so do not copy those lines to the site.
 
-CardSense transforms your phone into a professional card identification tool. Simply snap a photo of any sports card—baseball, basketball, football, hockey, or soccer—and our advanced AI instantly identifies the player, team, year, set, card number, rarity, and estimated market value.
+CardSense is the sports card scanner for collectors: take a photo and see who is on the card, what it is worth and an AI grade estimate. Check card values against recent eBay sales and keep your baseball, football, basketball, hockey and soccer cards in one collection.
 
 SMART IDENTIFICATION
-• AI trained on 5,000+ card types from Topps, Panini, Upper Deck, and more
-• Identifies rookies, inserts, parallels, autographs, and memorabilia cards
-• Detects special variants, serial numbers, and condition grades
-• Works with photos from your camera or existing library
+• Scan cards from Topps, Panini, Upper Deck, Bowman, Prizm and more
+• Identifies player, team, year, set, card number and rarity
+• Recognizes rookies, inserts, parallels, autographs, numbered and memorabilia cards
+• Works with your camera or with photos from your library
 
-REAL-TIME MARKET DATA
-• Live pricing powered by recent eBay sales
-• View average, median, and price ranges
-• Track sales velocity to spot market trends
-• Price history charts show value changes over time
+AI GRADING
+• Use CardSense as your AI card grader: get an estimated grade on the PSA 1–10 scale based on visible condition
+• Mark cards that are already graded by PSA, BGS, SGC or CGC
+• See which cards could be worth sending in for grading
+
+PRICE CHECK WITH REAL MARKET DATA
+• Card values based on recent eBay sales and listings (comps)
+• See the average, median and price range for each card
+• A clear notice when there is not enough market data for a card
 
 COLLECTION MANAGEMENT
-• Save unlimited cards to your digital collection
-• Create custom folders organized by team, sport, player, or rarity
-• Assign cards to multiple folders simultaneously
-• Track your total collection value with automatic updates
+• Save cards to your digital collection
+• Create folders by team, sport, player, set or rarity
+• Put one card in multiple folders
+• Follow the total value of your collection
 
 VALUABLE INSIGHTS
-• Monitor collection growth month-over-month
-• See your most valuable cards at a glance
-• Add personal notes and condition assessments
-• Full-text search across your entire collection
+• A chart of your collection value over time
+• Your most valuable cards at a glance
+• Add notes and edit card details
+• Search your whole collection
 
 SHARE YOUR FINDS
-• Generate beautiful social media cards
-• Share to Instagram, Twitter, and more
-• Professional layouts with card details and value
+• Create clean share images with card details and value
+• Share to Instagram, X and more
 
-Whether you're a seasoned collector tracking a portfolio or just discovered cards in the attic, CardSense gives you instant answers. No more endless Google searches or forum posts get accurate identification and fair market values in seconds.
+Whether you are a seasoned collector or just found a box of old cards in the attic, CardSense helps you find out what you have and what it is worth, without endless Google searches or forum posts.
 
-Join 10,000+ collectors who trust CardSense to identify and organize their sports card collections.
-
-Download now and start scanning!
+Download CardSense and scan your first card.
 
 ## Stack (Phase 0)
 
@@ -233,7 +202,7 @@ Do **not** use `sports card value` (vol 22,200, KD 71) or `sports card prices` (
 
 Title (≤60): `CardSense: Sports Card Scanner App for Collectors` (46)
 H1: carry **sports card scanner app** (one H1).
-Meta (110–180): scan any card, identify it, see eBay-based value; iPhone; five sports.
+Meta (110–180): scan any card, identify it, see its value and eBay listings; iPhone; five sports.
 
 ### Secondary (section H2s, feature copy)
 
@@ -288,7 +257,7 @@ Dropped / poisoned:
 | One H1 | sports card scanner app |
 | Hero lede / meta | identify + eBay value; five sports; free iPhone download |
 | How-it-works H2 | scan → identify → market value |
-| Market H2 | sports card prices / eBay sold comps |
+| Market H2 | sports card prices / live eBay listings |
 | Collection H2 | digital card vault / collection value |
 | Guides index | long-tails above |
 | FAQ | free app, which sports, how ID works, worth, best app |
@@ -335,14 +304,14 @@ Do not save more unless asked.
 ## ASO notes (do not mutate the live listing from this skill)
 
 Title already contains: CardSense, Sports, Card, Scanner.
-Subtitle already contains: Value, Guide, Price, Grading.
+Subtitle already contains: AI, Grading, Value, Price, Check.
 
 **US visibility:** brand queries only. Not in the top 50 for `sports card scanner`, `baseball card scanner`, or `sports card value`. CollX/PSA/Ludex/StarSnap occupy those lists. A competitor named **CardSense AI - Sports & TCG** sits at #2 for `cardsense` / `card sense`.
 
-**Subtitle keyword gaps:** "Value Guide, Price & Grading" repeats value/price already implied by the screenshots and omits identify, collection, baseball, and eBay. Title already has scanner; do not spend subtitle characters on scanner again. Stronger unused angles (30 chars): collection + baseball, identify + eBay comps.
+**Subtitle keyword gaps:** "AI Grading, Value, Price Check" omits identify, collection, baseball, and eBay. Title already has scanner; do not spend subtitle characters on scanner again. Stronger unused angles (30 chars): collection + baseball, identify + eBay comps.
 
-**Keyword-field suggestions** (skip tokens already in title/subtitle: cardsense, sports, card, scanner, value, guide, price, grading):
+**Keyword-field suggestions** (skip tokens already in title/subtitle: cardsense, sports, card, scanner, ai, value, price, check, grading):
 
-- identify, identification, ebay, collection, inventory, baseball, basketball, football, hockey, soccer, rookie, parallel, worth, appraisal, topps, panini
+- guide, identify, identification, ebay, collection, inventory, baseball, basketball, football, hockey, soccer, rookie, parallel, worth, appraisal, topps, panini
 
-**Rating-count blocker:** 29 ratings, 4.38 average. Under 50, so the site must not output `aggregateRating`. An in-app review prompt at a success milestone (first successful ID, or first card saved to the collection) beats an onboarding prompt. iOS grants about 3 prompts per year.
+**Rating-count blocker:** 38 ratings, 4.34 average. Under 50, so the site must not output `aggregateRating`. An in-app review prompt at a success milestone (first successful ID, or first card saved to the collection) beats an onboarding prompt. iOS grants about 3 prompts per year.

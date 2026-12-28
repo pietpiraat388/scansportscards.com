@@ -1,7 +1,7 @@
 import type { FeatureImage, Guide } from './types';
 import { rookieGuides } from './rookies';
 
-const D = '2026-08-26';
+const D = '2026-12-28';
 
 function feat(slug: string, alt: string): FeatureImage {
   return { src: `/assets/guides/${slug}-feature.webp`, alt, width: 1536, height: 1024 };
@@ -83,7 +83,7 @@ export const guides: Guide[] = [
         ],
         figure: {
           shot: 4,
-          caption: 'Market data screen with an eBay-based estimate, range, demand, and recent sales',
+          caption: 'Market data screen with an indicative asking price, the range, and active eBay listings',
         },
       },
       {
@@ -111,7 +111,7 @@ export const guides: Guide[] = [
         },
         cta: {
           title: 'Check a card from a photo',
-          text: 'CardSense identifies player, year, set, card number, and rarity, then shows an estimated value from recent eBay sales.',
+          text: 'CardSense identifies player, year, set, card number, and rarity, then shows an estimated value and active eBay listings to compare.',
         },
       },
       {
@@ -177,11 +177,11 @@ export const guides: Guide[] = [
       {
         h2: 'Where sports card prices come from',
         paras: [
-          'For most cards, the reference market is eBay. It hosts the most completed sports card sales across sports, eras, and price brackets. That is why CardSense builds estimates on recent eBay sales. Six-figure cards also trade at specialist auctions, but for the cards in a typical binder, recent eBay sales are the market.',
+          'For most cards, the reference market is eBay. It hosts the most completed sports card sales across sports, eras, and price brackets. CardSense shows the other half of that market: active eBay listings, which are asking prices. Six-figure cards also trade at specialist auctions, but for the cards in a typical binder, recent eBay sales are the market.',
         ],
         figure: {
           shot: 4,
-          caption: 'Estimated value, demand, range, and a list of recent eBay sales on the Market Data screen',
+          caption: 'Indicative asking price, range, and comparable active eBay listings on the Market data screen',
         },
       },
       {
@@ -210,7 +210,7 @@ export const guides: Guide[] = [
         },
         cta: {
           title: 'Skip the manual eBay search',
-          text: 'Photograph the card. CardSense identifies it and shows an estimate from recent eBay sales, with average, median, range, and a chart.',
+          text: 'Photograph the card. CardSense identifies it and shows an estimated value, plus active eBay listings with an indicative asking price and the range.',
         },
       },
       {
@@ -224,7 +224,7 @@ export const guides: Guide[] = [
         paras: [
           'Search the exact player, year, set, and card number. Add the parallel name or serial range if you have one. Filter to sold and completed. Ignore auctions that ended with one weird bid and a lot of watchers but no second bidder. Prefer a handful of sales from the last 30 to 90 days over a two-year-old outlier.',
           'Match condition. A raw near-mint copy is not a PSA 10, and a PSA 8 is not a raw "looks fine in the photo" card. If you only find graded comps, say so to yourself and discount. If you only find raw comps and you plan to sell graded, you do not have the number yet.',
-          'Shipping and fees are part of the price. A $40 card plus $8 shipping is not a $40 sale. International postage makes this worse. When an app shows a range from recent eBay sales, treat that range as a snapshot of completed prices, then sanity-check two or three of the underlying listings if the card is valuable enough to argue about.',
+          'Shipping and fees are part of the price. A $40 card plus $8 shipping is not a $40 sale. International postage makes this worse. When an app shows a range, find out whether it comes from sold or active listings. In CardSense the range comes from active eBay listings, so sanity-check it against two or three completed sales if the card is valuable enough to argue about.',
         ],
       },
       {
@@ -246,10 +246,10 @@ export const guides: Guide[] = [
     eyebrow: 'Worth check',
     lede: 'A shoebox in the attic or a binder from childhood: here is a three-step method to get from unknown cardboard to a real market number.',
     directAnswer:
-      '<strong>Your sports cards are worth what buyers recently paid</strong> for the same cards in the same condition. Identify each card exactly (year, set, number, variant), judge condition honestly, then compare recent sold prices. A scanner app can run that lookup from a photo.',
+      '<strong>Your sports cards are worth what buyers recently paid</strong> for the same cards in the same condition. Identify each card exactly (year, set, number, variant), judge condition honestly, then compare recent sold prices. A scanner app can do the identification from a photo and show an estimated value.',
     cardTitle: 'What are my sports cards worth?',
     cardText:
-      'Found a box in the attic? Identify the exact card, judge condition, then compare recent sold prices. The app can do the lookup from a photo.',
+      'Found a box in the attic? Identify the exact card, judge condition, then compare recent sold prices. The app can identify the card from a photo.',
     featuredOnHome: true,
     featureImage: feat(
       'sports-card-worth',
@@ -289,8 +289,8 @@ export const guides: Guide[] = [
           'That identification step is where manual lookups go wrong, and it is what a <a href="/">sports card scanner</a> automates from a photo.',
         ],
         figure: {
-          shot: 2,
-          caption: 'Confirm Card screen before identification starts, with Retake and Choose Another',
+          shot: 1,
+          caption: 'Scan frame around a card, with the photo library and shutter below it',
         },
       },
       {
@@ -312,7 +312,7 @@ export const guides: Guide[] = [
         ],
         cta: {
           title: 'Get the answer from one photo',
-          text: 'Scan a card with CardSense: identification plus an estimated value from recent eBay sales, with average, median, range, and price history.',
+          text: 'Scan a card with CardSense: identification plus an estimated value, with active eBay listings and their price range to compare.',
         },
       },
       {
@@ -335,7 +335,7 @@ export const guides: Guide[] = [
           items: [
             '<strong>Sell</strong> when the current price meets your goal, especially around a career peak.',
             '<strong>Grade</strong> when a card is valuable and clean enough that a certified grade would beat the fee. See <a href="/sports-card-grading">sports card grading</a>, or check one card with the <a href="/card-grading-calculator">card grading calculator</a>.',
-            '<strong>Keep</strong> and track. CardSense updates a collection total so you can decide later with fresh comps.',
+            '<strong>Keep</strong> and track. CardSense keeps a collection total and a value chart, so you can decide later.',
           ],
         },
       },
@@ -344,7 +344,7 @@ export const guides: Guide[] = [
         paras: [
           'This is the actual attic problem. You do not know the set. The back is in a language you do not collect. The foil pattern does not match the two sets you remember from childhood. Manual lookup here means flipping through checklists until something matches the photo, which is how people spend an evening and still price the wrong parallel.',
           'Work in batches. Photograph a stack in decent light. Identify each card. Save anything with a real number attached. Leave the rest in a "look later" pile instead of throwing it out. Junk-wax commons are still easier to move as a bulk lot than as 400 individual listings. <a href="/baseball-card-scanner">Scan baseball cards</a> when the box is mostly Topps; the <a href="/best-sports-card-scanner-app">best sports card scanner app</a> page is the pick if you still need to choose a tool.',
-          'If a card comes back with a wide range, that is information. Wide range usually means thin trading, mixed condition in the comps, or a variant the market does not agree on. Do not pick the high end because it feels better. Pick the median and move on unless the card is valuable enough to justify a longer search.',
+          'If a card comes back with a wide range, that is information. Wide range usually means thin trading, mixed condition in the comps, or a variant the market does not agree on. Do not pick the high end because it feels better. Pick the middle and move on unless the card is valuable enough to justify a longer search.',
         ],
       },
     ],
@@ -370,7 +370,7 @@ export const guides: Guide[] = [
       'White-gloved hand holding a slabbed silhouette baseball card next to a bent raw copy on a white table',
     ),
     datePublished: '2026-07-12',
-    dateModified: '2026-10-22',
+    dateModified: D,
     related: ['/sports-card-value', '/sports-card-prices', '/sports-card-worth', '/baseball-cards-worth-money'],
     sources: [
       {
@@ -446,8 +446,8 @@ export const guides: Guide[] = [
           'PSA is the largest and usually the most liquid market for slabs. CGC publishes a full US fee table. BGS is known for subgrades and its Black Label. SGC has a strong vintage reputation. The "best" company depends on the card and where you plan to sell it, not a universal ranking.',
         ],
         figure: {
-          shot: 3,
-          caption: 'Card detail with a Rookie Card badge. Condition still has to be judged separately from the ID.',
+          shot: 6,
+          caption: 'Card specifications and a rarity score after a scan. Condition still has to be judged separately from the ID.',
         },
       },
       {
@@ -460,13 +460,13 @@ export const guides: Guide[] = [
         ],
         cta: {
           title: 'Price the card raw first',
-          text: 'Scan the card, see the eBay-based estimate, then compare that raw number to graded comps before you pay a submission fee.',
+          text: 'Scan the card, see the estimated value and active eBay listings, then compare that raw number to graded comps before you pay a submission fee.',
         },
       },
       {
-        h2: 'This app does not grade cards',
+        h2: 'This app estimates condition. It does not grade cards',
         paras: [
-          'CardSense identifies a card and estimates a market value. It does not replace PSA, BGS, or SGC. Use the scan to decide whether a card is even in the conversation, then look at graded comps if the raw number is high enough.',
+          'CardSense identifies a card, estimates its value, and suggests a condition from the photo. That is an AI estimate, not a grade, and it does not replace PSA, BGS, or SGC. Use the scan to decide whether a card is even in the conversation, then look at graded comps if the raw number is high enough.',
           'Some other apps do estimate a grade from a photo. Our comparison of <a href="/card-grading-app">card grading apps</a> explains what those estimates can and cannot tell you.',
         ],
       },
@@ -692,11 +692,11 @@ export const guides: Guide[] = [
         },
         figure: {
           shot: 5,
-          caption: 'Collection vault with search and filters, including baseball cards mixed with other sports',
+          caption: 'Collection screen with search, filters, and folders for rookies and different sports',
         },
         cta: {
           title: 'Scan a baseball card',
-          text: 'Photograph any Topps, Bowman, Fleer, or Upper Deck baseball card. CardSense returns the ID and an eBay-based estimate.',
+          text: 'Photograph any Topps, Bowman, Fleer, or Upper Deck baseball card. CardSense returns the ID, an estimated value and active eBay listings to compare.',
         },
       },
       {
@@ -771,12 +771,12 @@ export const guides: Guide[] = [
           ],
         },
         figure: {
-          shot: 6,
-          caption: 'Identified basketball card with player name, price range, and demand overlays',
+          shot: 2,
+          caption: 'Identified 2023 Prizm Silver basketball card with an estimated value and the price range of eBay listings',
         },
         cta: {
           title: 'Scan a basketball card',
-          text: 'Photograph an NBA card. CardSense reads the set and parallel, then shows an estimate from recent eBay sales.',
+          text: 'Photograph an NBA card. CardSense reads the set and parallel, then shows an estimated value and active eBay listings to compare.',
         },
       },
       {
@@ -860,7 +860,7 @@ export const guides: Guide[] = [
         },
         cta: {
           title: 'Scan a football card',
-          text: 'Photograph an NFL card, including autographs and numbered parallels. CardSense identifies it and shows an eBay-based estimate.',
+          text: 'Photograph an NFL card, including autographs and numbered parallels. CardSense identifies it and shows an estimated value and active eBay listings to compare.',
         },
       },
       {
@@ -943,7 +943,7 @@ export const guides: Guide[] = [
         },
         cta: {
           title: 'Scan a hockey card',
-          text: 'Photograph Young Guns, vintage O-Pee-Chee, or a modern parallel. CardSense identifies the card and shows an estimate from recent eBay sales.',
+          text: 'Photograph Young Guns, vintage O-Pee-Chee, or a modern parallel. CardSense identifies the card and shows an estimated value and active eBay listings to compare.',
         },
       },
       {
@@ -964,7 +964,7 @@ export const guides: Guide[] = [
         h2: 'Goalies, skaters, and a smaller auction tape',
         paras: [
           'Star goaltenders have a dedicated following, and their key rookies are chased. The premium still concentrates on elite forwards more often than not. Position is a hint, not a rule. The player\'s actual career is the rule.',
-          'Because fewer copies of many hockey cards trade, a three-sale sample can bounce. Do not treat one outlier as the market. If you are selling, look at more than the app\'s point estimate. If you are keeping, a vault total that moves around on thin names is expected. Grade only when raw and graded comps for that exact Young Guns or vintage star are far apart after fees.',
+          'Because fewer copies of many hockey cards trade, a three-sale sample can bounce. Do not treat one outlier as the market. If you are selling, look at more than the app\'s point estimate. If you are keeping, check thin names again now and then instead of trusting one number. Grade only when raw and graded comps for that exact Young Guns or vintage star are far apart after fees.',
           'Early-1990s hockey was overprinted like junk wax everywhere else. Base cards from that window are usually commons. Value from the era sits in scarcer inserts, key rookies of all-time greats in high grades, and premium issues. Age is not a shortcut around that fact.',
         ],
       },
@@ -1023,7 +1023,7 @@ export const guides: Guide[] = [
         },
         cta: {
           title: 'Scan a soccer card',
-          text: 'Photograph a club or national-team card. CardSense identifies it and shows an estimate from recent eBay sales.',
+          text: 'Photograph a club or national-team card. CardSense identifies it and shows an estimated value and active eBay listings to compare.',
         },
       },
       {
@@ -1036,7 +1036,7 @@ export const guides: Guide[] = [
       {
         h2: 'How to check a soccer card from a photo',
         paras: [
-          'Club crest, national-team kit, set name, and year are the identifiers. Photograph the front and glance at the back for the set line. Confirm that the scanner\'s set matches that line. Then read the eBay range. If the player is global, comps may include more than one country\'s listings; shipping and currency will scatter the range. There is no soccer-only scanner page. Use the <a href="/">sports card scanner</a> homepage or the <a href="/best-sports-card-scanner-app">sports card scanner app</a> comparison.',
+          'Club crest, national-team kit, set name, and year are the identifiers. Photograph the front and glance at the back for the set line. Confirm that the scanner\'s set matches that line. Then read the range of eBay listings. If the player is global, comps may include more than one country\'s listings; shipping and currency will scatter the range. There is no soccer-only scanner page. Use the <a href="/">sports card scanner</a> homepage or the <a href="/best-sports-card-scanner-app">sports card scanner app</a> comparison.',
         ],
       },
       {
@@ -1060,7 +1060,7 @@ export const guides: Guide[] = [
     eyebrow: 'App comparison',
     lede: 'Every scanner promises to identify your cards and tell you what they are worth. They differ in what happens next: selling, TCG, grading, or tracking a collection.',
     directAnswer:
-      'The best sports card scanner app depends on what you do after the scan. CardSense fits iPhone collectors who want identification, values from recent eBay sales and a collection vault. CollX adds a built-in marketplace. Ludex covers trading card games and Android. StarSnap leans toward grading guidance.',
+      'The best sports card scanner app depends on what you do after the scan. CardSense fits iPhone collectors who want identification, an estimated value, active eBay listings and a collection vault. CollX adds a built-in marketplace. Ludex covers trading card games and Android. StarSnap leans toward grading guidance.',
     cardTitle: 'best sports card scanner app',
     cardText:
       'CardSense, CollX, Ludex, and StarSnap side by side on price, sports coverage, and pricing data. CardSense is ours; the page says so.',
@@ -1070,10 +1070,10 @@ export const guides: Guide[] = [
       'Four black phones face-down on a white table with a baseball, basketball, football, hockey puck, and a blank card',
     ),
     datePublished: '2026-08-04',
-    dateModified: '2026-10-22',
+    dateModified: D,
     related: ['/sports-card-prices', '/sports-card-value', '/sports-card-grading', '/baseball-card-scanner'],
     sources: [
-      { name: 'CardSense on the App Store (checked October 22, 2026)', url: 'https://apps.apple.com/app/id6757801294' },
+      { name: 'CardSense on the App Store (checked December 28, 2026)', url: 'https://apps.apple.com/app/id6757801294' },
       { name: 'CollX on the App Store (checked October 22, 2026)', url: 'https://apps.apple.com/us/app/collx-sports-card-scanner/id1581164444' },
       { name: 'CollX on Google Play (checked October 22, 2026)', url: 'https://play.google.com/store/apps/details?id=app.collx.android' },
       { name: 'CollX website', url: 'https://collx.app/' },
@@ -1085,7 +1085,7 @@ export const guides: Guide[] = [
     faqs: [
       {
         q: 'What is the best free sports card scanner app?',
-        a: 'All four apps here are free to download. CardSense is free on iPhone, with an optional premium unlock for unlimited scans and full market details. Ludex lists a free membership with unlimited scans, up to 60 saved cards, and up to 5 eBay listings a month. CollX and StarSnap are free to download with paid upgrades. Pick the free app whose paid upgrade matches the job you actually need.',
+        a: 'All four apps here are free to download. CardSense is free on iPhone, with a limited number of free scans and an optional premium upgrade for unlimited scans and your full collection. Ludex lists a free membership with unlimited scans, up to 60 saved cards, and up to 5 eBay listings a month. CollX and StarSnap are free to download with paid upgrades. Pick the free app whose paid upgrade matches the job you actually need.',
       },
       {
         q: 'Is there a sports card scanner app for Android?',
@@ -1097,12 +1097,12 @@ export const guides: Guide[] = [
       },
       {
         q: 'Do card scanner apps use sold prices or asking prices?',
-        a: 'It depends on the app. CardSense builds estimates from recent eBay sales. Ludex lists values from eBay completed sales and other marketplaces. CollX says it uses historical auction prices for an average market value. StarSnap lists market price estimates without naming the source. Sold prices beat asking prices either way.',
+        a: 'It depends on the app. CardSense shows an estimated value and, next to it, active eBay listings with an indicative asking price. Ludex lists values from eBay completed sales and other marketplaces. CollX says it uses historical auction prices for an average market value. StarSnap lists market price estimates without naming the source. Sold prices beat asking prices either way.',
         learnMore: { href: '/sports-card-prices', label: 'How to check sports card prices' },
       },
       {
         q: 'Can a scanner app grade my card?',
-        a: 'No. A scanner can identify a card and, in StarSnap\'s case, suggest a condition label such as Mint or Near Mint. That is not a PSA, SGC, CGC, or BGS grade. Professional grading still means sending the card to a grading company.',
+        a: 'No. A scanner can identify a card and suggest a condition, as CardSense and StarSnap do with labels such as Mint or Near Mint. That is not a PSA, SGC, CGC, or BGS grade. Professional grading still means sending the card to a grading company.',
         learnMore: { href: '/sports-card-grading', label: 'When sports card grading pays' },
       },
     ],
@@ -1110,25 +1110,25 @@ export const guides: Guide[] = [
       {
         h2: 'Disclosure: CardSense is ours',
         paras: [
-          'CardSense is our app. This site exists to support it. Instead of a rigged ranking, this comparison sticks to what each app says about itself on its public listing or website (checked October 22, 2026) and says which collector each one fits. Where CardSense is not the right choice, it says so.',
+          'CardSense is our app. This site exists to support it. Instead of a rigged ranking, this comparison sticks to what each app says about itself on its public listing or website (CardSense checked December 28, 2026, the other three October 22, 2026) and says which collector each one fits. Where CardSense is not the right choice, it says so.',
         ],
       },
       {
         h2: 'The four apps at a glance',
         paras: [
-          'Facts in this table come from each app\'s App Store listing, Play listing, or official site, re-checked on October 22, 2026. Limits and prices change; open the listing before you pay.',
+          'Facts in this table come from each app\'s App Store listing, Play listing, or official site, checked on October 22, 2026. The CardSense column describes version 1.2.0, checked on December 28, 2026. Limits and prices change; open the listing before you pay.',
         ],
         table: {
           headers: ['', 'CardSense', 'CollX', 'Ludex', 'StarSnap'],
           rows: [
             ['Focus', 'Identify, value, track sports cards', 'Scan plus buy/sell marketplace', 'Sports cards and TCG', 'Scan with grading guidance'],
             ['Platform', 'iPhone, iOS 18.2+', 'iPhone, iPad, and Android', 'iOS and Android', 'iPhone and iPad'],
-            ['Pricing data', 'Recent eBay sales', 'Historical auction prices; average market value', 'eBay completed sales and other marketplaces', 'Market price estimates plus grade hints'],
+            ['Pricing data', 'Estimated value, plus active eBay listings (asking prices)', 'Historical auction prices; average market value', 'eBay completed sales and other marketplaces', 'Market price estimates plus grade hints'],
             ['Sports', 'Baseball, basketball, football, hockey, soccer', 'Sports, TCG, and non-sport cards', 'Sports plus TCG', 'Sports cards'],
             ['Download', 'Free, with a premium unlock', 'Free, with CollX Pro', 'Free membership, plus paid plans', 'Free, with Premium'],
             [
               'Free tier: what\'s free',
-              'Free download on iPhone. Premium unlocks unlimited scans and full market details. The listing does not state a free scan cap.',
+              'Free download on iPhone with a limited number of scans. Premium unlocks unlimited scans and your full collection. The listing does not state the number of free scans.',
               'Free download. Scan, average market value, collection, and marketplace. CollX Pro ($10/month or $100/year) adds unlimited collection size, marketplace credit, CollX AI, CSV export, and more. The listing does not state a free collection cap.',
               'Free membership: unlimited scans, up to 60 saved cards, and up to 5 eBay listings a month.',
               'Free download. Premium adds unlimited identifications, in-depth market reports, and priority support. The listing does not state a free identification cap.',
@@ -1139,9 +1139,9 @@ export const guides: Guide[] = [
       {
         h2: 'Best free sports card scanner app',
         answer:
-          'All four apps are free to download. CardSense is free on iPhone, and an optional premium unlock adds unlimited scans and full market details. Check each app\'s listing for what its free tier includes, because limits change. Pick the free app whose paid upgrade matches the job you actually need.',
+          'All four apps are free to download. CardSense is free on iPhone, and an optional premium upgrade adds unlimited scans and your full collection. Check each app\'s listing for what its free tier includes, because limits change. Pick the free app whose paid upgrade matches the job you actually need.',
         paras: [
-          'CardSense is free on the App Store for iPhone. The listing describes an in-app premium unlock for unlimited scans and full market details. It does not publish a free-tier scan number, so this page does not invent one.',
+          'CardSense is free on the App Store for iPhone. The free version includes a limited number of scans, and an in-app premium upgrade adds unlimited scans and your full collection. The listing does not state the number of free scans, so check it in the app.',
           'CollX is free to download on the App Store and on Google Play. The listing covers scanning, an average market value, a collection, and a buy/sell marketplace. CollX Pro is listed at $10/month or $100/year and names extras such as unlimited collection size, a $10 monthly marketplace credit, CollX AI, EasyPrice, CSV export, and printable checklists.',
           'Ludex is free to download on the App Store and Google Play. Its listing spells out a Free Membership: unlimited scans across sports and TCG categories, up to 60 cards in the collection, and up to 5 eBay listings a month. Paid Lite, Standard, and Pro plans raise collection and listing limits.',
           'StarSnap is free to download on the App Store. Its listing offers identification, market price estimates, condition suggestions, and collection tools. Premium is described as unlimited identifications, in-depth market reports, and priority support. A Google Play listing was not found on the check date.',
@@ -1150,19 +1150,19 @@ export const guides: Guide[] = [
       {
         h2: 'How to choose',
         paras: [
-          'Match the app to the job after the scan. If you want a marketplace in the same app, CollX is built for that. If you collect Pokémon as well as sports, or you need Android, Ludex fits, and CollX also lists Android. If you are trying to decide whether a card even looks like a grading candidate, StarSnap leans toward condition labels such as Mint, Near Mint, and Excellent. If you want identification, values from recent eBay sales, and a collection vault on iPhone, that is CardSense.',
+          'Match the app to the job after the scan. If you want a marketplace in the same app, CollX is built for that. If you collect Pokémon as well as sports, or you need Android, Ludex fits, and CollX also lists Android. If you are trying to decide whether a card even looks like a grading candidate, StarSnap leans toward condition labels such as Mint, Near Mint, and Excellent. If you want identification, an estimated value with active eBay listings beside it, and a collection vault on iPhone, that is CardSense.',
         ],
         cta: {
           title: 'Try CardSense free',
-          text: 'Free on the App Store for iPhone. Premium unlocks unlimited scans and full market details.',
+          text: 'Free on the App Store for iPhone. Premium unlocks unlimited scans and your full collection.',
         },
       },
       {
         h2: 'What "best" cannot mean, plus accuracy and the hardware red herring',
         paras: [
           'Google for this query is a pile of App Store listings, Reddit threads, and each company\'s own site. There is no independent lab score. Accuracy claims in marketing copy are not something this page will repeat as fact. A useful comparison is jobs: marketplace, TCG, grading guidance, or a clean identify-and-track loop on iPhone. If you want an estimated grade from a photo, compare <a href="/card-grading-app">AI card grading apps</a> instead.',
-          'CardSense does not buy or sell cards, does not scan Pokémon, and does not run on Android. If those are requirements, pick the app that lists them. If you want eBay-based comps and a vault after the scan, stay. The rest of this site is the method behind the numbers: <a href="/sports-card-prices">sold prices</a>, <a href="/sports-card-value">the five value factors</a>, and <a href="/sports-card-grading">when grading pays</a>.',
-          'Identification is hardest on parallels that differ in a thin foil line. The workable habit is: scan, read the set line, then trust the comps. Reddit threads about "fastest scanner" are useful for software feel and less useful for a single accuracy percentage.',
+          'CardSense does not buy or sell cards, does not scan Pokémon, and does not run on Android. If those are requirements, pick the app that lists them. If you want an estimated value, active eBay listings, and a vault after the scan, stay. The rest of this site is the method behind the numbers: <a href="/sports-card-prices">sold prices</a>, <a href="/sports-card-value">the five value factors</a>, and <a href="/sports-card-grading">when grading pays</a>.',
+          'Identification is hardest on parallels that differ in a thin foil line. The workable habit is: scan, read the set line, then look at the comps. Reddit threads about "fastest scanner" are useful for software feel and less useful for a single accuracy percentage.',
           'Google also ranks physical document scanners for this query. Those machines digitize a collection. They do not identify a 1986 Fleer from a living-room photo. If you wanted a Fujitsu, you are on the wrong page. If you wanted a phone app, compare the four above and download the one whose after-scan job matches yours.',
         ],
       },
@@ -1350,11 +1350,11 @@ export const guides: Guide[] = [
     title: 'Baseball Card Scanner: Identify and Value Cards from a Photo',
     metaTitle: 'Baseball Card Scanner: Identify & Value Any Card | CardSense',
     description:
-      'Scan baseball cards with your iPhone. CardSense identifies the player, year, set, and card number, then shows a value from recent eBay sales.',
+      'Scan baseball cards with your iPhone. CardSense identifies the player, year, set, and card number, then shows its value and eBay listings.',
     eyebrow: 'Baseball scanner',
     lede: 'Seventy years of Topps, junk-wax mountains, and Bowman prospects that all look alike. Baseball is the sport where scanning beats searching by hand.',
     directAnswer:
-      '<strong>A baseball card scanner identifies a card from a photo and shows what it is worth.</strong> Snap a picture with your iPhone and CardSense returns the player, team, year, set, card number, and rarity, plus an estimated value based on recent eBay sales. It is free to download and works on junk-wax commons and vintage Topps alike.',
+      '<strong>A baseball card scanner identifies a card from a photo and shows what it is worth.</strong> Snap a picture with your iPhone and CardSense returns the player, team, year, set, card number, and rarity, plus an estimated value and active eBay listings to compare. It is free to download and works on junk-wax commons and vintage Topps alike.',
     cardTitle: 'Scan baseball cards from a photo',
     cardText:
       'Why baseball is the hardest sport to look up by hand, and how a scan reads the year, set, and card number that set the price.',
@@ -1372,11 +1372,11 @@ export const guides: Guide[] = [
     ],
     howto: {
       name: 'How to scan a baseball card',
-      description: 'Photograph the card, confirm the crop, then read the identification and eBay-based estimate.',
+      description: 'Photograph the card, confirm the crop, then read the identification and estimated value.',
       steps: [
         { name: 'Photograph the card', text: 'Use the camera or a library photo. Keep the card fully visible and well-lit.' },
         { name: 'Confirm the crop', text: 'Check the Confirm Card screen. Retake or choose another picture if needed, then start identification.' },
-        { name: 'Read the result', text: 'Check player, year, set, and number, then the eBay-based value. Save it to a folder if you want a running total.' },
+        { name: 'Read the result', text: 'Check player, year, set, and number, then the estimated value and the eBay listings. Save it to a folder if you want a running total.' },
       ],
     },
     faqs: [
@@ -1386,7 +1386,7 @@ export const guides: Guide[] = [
       },
       {
         q: 'Does scanning work on vintage baseball cards?',
-        a: 'Scanner apps handle vintage cardboard as well as modern releases. CardSense is trained on more than 5,000 card types including Topps, Bowman, Fleer, and Upper Deck. Era still changes value; see the baseball values guide.',
+        a: 'Scanner apps handle vintage cardboard as well as modern releases. CardSense reads cards from Topps, Bowman, Fleer, and Upper Deck. Era still changes value; see the baseball values guide.',
       },
     ],
     sections: [
@@ -1410,14 +1410,14 @@ export const guides: Guide[] = [
           ],
         },
         figure: {
-          shot: 2,
-          caption: 'Confirm Card screen with a 1986 Fleer basketball example of the same identification flow baseball uses',
+          shot: 6,
+          caption: 'Specifications after a scan: year, brand, card number, parallel, sport, and team. The example is a basketball card; baseball cards get the same fields',
         },
       },
       {
         h2: 'From scan to market value',
         paras: [
-          'After the ID, CardSense shows an estimate from recent eBay sales: average, median, range, a chart, and sales velocity. Same sold-prices-first approach as the <a href="/sports-card-prices">prices guide</a>.',
+          'After the ID, CardSense shows an estimated value. The market section adds active eBay listings: an indicative asking price, the range, and the number of matches. Those are asking prices, so compare them with sold prices the way the <a href="/sports-card-prices">prices guide</a> shows.',
         ],
         cta: {
           title: 'Scan your first baseball card free',
@@ -1432,7 +1432,7 @@ export const guides: Guide[] = [
           items: [
             'Scan the stars first: big names, obvious rookies, anything shiny or numbered.',
             'Save keepers into the app. Folders by team, player, or era.',
-            'Let the totals do the math. The collection value updates as you go.',
+            'Let the totals do the math. The collection value updates as you add cards.',
           ],
         },
       },
@@ -1440,7 +1440,7 @@ export const guides: Guide[] = [
         h2: 'Scanner app or manual lookup?',
         paras: [
           'For a single modern card you already recognize, a sold-listings search is fine. The scanner pays off when identification is the bottleneck: unmarked vintage, stacks of junk wax, prospect cards from sets you do not know, or parallels that differ in a foil pattern.',
-          'Hardware "card scanners" in Google results are often document scanners. That is a different product. This page is about a phone camera reading the card, then attaching comps. If you are still choosing an app, the <a href="/best-sports-card-scanner-app">scanner comparison</a> is the honest version, including where CardSense is not the pick.',
+          'Hardware "card scanners" in Google results are often document scanners. That is a different product. This page is about a phone camera reading the card, then showing an estimated value and comps from active eBay listings. If you are still choosing an app, the <a href="/best-sports-card-scanner-app">scanner comparison</a> is the honest version, including where CardSense is not the pick.',
         ],
       },
       {
@@ -1459,14 +1459,14 @@ export const guides: Guide[] = [
     title: 'Football Card Scanner: Identify NFL Cards from a Photo',
     metaTitle: 'Football Card Scanner: Identify NFL Cards | CardSense',
     description:
-      'Scan football cards with your iPhone. CardSense identifies NFL rookies, parallels, and autographs, then shows a value from recent eBay sales.',
+      'Scan football cards with your iPhone. CardSense identifies NFL rookies, parallels, and autographs, then shows a value and eBay listings.',
     eyebrow: 'Football scanner',
     lede: 'Quarterbacks, rookie classes, and numbered parallels that look like the base card until you catch the foil. A photo is faster than guessing the set from memory.',
     directAnswer:
-      '<strong>A football card scanner identifies an NFL card from a photo and returns an estimated market value.</strong> CardSense reads player, team, year, set, card number, and rarity, then shows comps from recent eBay sales. It handles base rookies, colored parallels, autographs, and memorabilia cards.',
+      '<strong>A football card scanner identifies an NFL card from a photo and returns an estimated market value.</strong> CardSense reads player, team, year, set, card number, and rarity, then shows an estimated value and active eBay listings to compare. It handles base rookies, colored parallels, autographs, and memorabilia cards.',
     cardTitle: 'Scan football cards from a photo',
     cardText:
-      'Quarterbacks, rookies, and numbered parallels. How a phone photo identifies an NFL card and pulls recent eBay comps.',
+      'Quarterbacks, rookies, and numbered parallels. How a phone photo identifies an NFL card and shows eBay listings to compare.',
     featuredOnHome: true,
     featureImage: feat(
       'football-card-scanner',
@@ -1481,11 +1481,11 @@ export const guides: Guide[] = [
     ],
     howto: {
       name: 'How to scan a football card',
-      description: 'Photograph the NFL card, confirm the crop, then read the identification and eBay-based estimate.',
+      description: 'Photograph the NFL card, confirm the crop, then read the identification and estimated value.',
       steps: [
         { name: 'Photograph the card', text: 'Fill the frame. Light the surface so foil and serial numbers are visible.' },
         { name: 'Confirm, then identify', text: 'Check the crop. Start identification. Glance at year, set, and number before you trust the value.' },
-        { name: 'Save keepers', text: 'Drop rookies, RPAs, and numbered parallels into a football folder so the vault total stays current.' },
+        { name: 'Save keepers', text: 'Drop rookies, RPAs, and numbered parallels into a football folder so the collection total includes them.' },
       ],
     },
     faqs: [
@@ -1508,15 +1508,15 @@ export const guides: Guide[] = [
       {
         h2: 'What to check after the scan',
         paras: [
-          'Look at year, set, and card number first. Then look at whether the app marked a parallel, autograph, or memorabilia variant. If the card has a serial stamp in the corner, that stamp should match the ID. Then read the eBay estimate the same way you would a sold-listings search: average, median, range, not one outlier.',
+          'Look at year, set, and card number first. Then look at whether the app marked a parallel, autograph, or memorabilia variant. If the card has a serial stamp in the corner, that stamp should match the ID. Then read the estimated value next to the active eBay listings: the indicative asking price and the range, not one outlier. Check sold listings too before you buy or sell.',
         ],
         figure: {
           shot: 4,
-          caption: 'Market Data view with estimated value, range, demand, and recent eBay sales',
+          caption: 'Market data view with an indicative asking price, the range, and comparable active eBay listings',
         },
         cta: {
           title: 'Scan an NFL card',
-          text: 'Free on the App Store. Photograph a football card and see the identification plus an eBay-based estimate.',
+          text: 'Free on the App Store. Photograph a football card and see the identification, an estimated value, and active eBay listings.',
         },
       },
       {
@@ -1529,7 +1529,7 @@ export const guides: Guide[] = [
         h2: 'Foil, patches, and light',
         paras: [
           'Football cards hide information in gloss. A serial number in a corner disappears in glare. A patch window looks like a color blob if you shoot from too high and too close to a lamp. Tilt the card, fill the frame, and use even light. The Confirm Card screen exists so you can retake before you spend a scan.',
-          'After identification, match the result to the physical card: year, set, number, parallel, autograph. Then read the eBay range. If you are pricing an RPA, comps for the <a href="/rookie-card-values">base rookie</a> are the wrong comps. The <a href="/football-card-values">football values page</a> is the market context; this page is the capture step.',
+          'After identification, match the result to the physical card: year, set, number, parallel, autograph. Then read the range of eBay listings. If you are pricing an RPA, comps for the <a href="/rookie-card-values">base rookie</a> are the wrong comps. The <a href="/football-card-values">football values page</a> is the market context; this page is the capture step.',
         ],
       },
       {
@@ -1549,11 +1549,11 @@ export const guides: Guide[] = [
     title: 'Basketball Card Scanner: Identify NBA Cards from a Photo',
     metaTitle: 'Basketball Card Scanner: Identify NBA Cards | CardSense',
     description:
-      'Scan basketball cards with your iPhone. CardSense identifies NBA rookies, inserts, and parallels, then shows a value from recent eBay sales.',
+      'Scan basketball cards with your iPhone. CardSense identifies NBA rookies, inserts, and parallels, then shows a value and eBay listings.',
     eyebrow: 'Basketball scanner',
     lede: 'The same rookie photo can be a base card, a colored parallel, or a 1/1. A scan is how you find out which one you are holding.',
     directAnswer:
-      '<strong>A basketball card scanner identifies an NBA card from a photo, including the parallel, and shows an estimated value from recent eBay sales.</strong> CardSense returns player, team, year, set, card number, and rarity. That last field is the one that usually decides whether two cards that look alike are worth pocket change or real money.',
+      '<strong>A basketball card scanner identifies an NBA card from a photo, including the parallel, and shows an estimated value, with active eBay listings to compare.</strong> CardSense returns player, team, year, set, card number, and rarity. That last field is the one that usually decides whether two cards that look alike are worth pocket change or real money.',
     cardTitle: 'Scan basketball cards from a photo',
     cardText:
       'Rookies, inserts, and parallels of the same player. Scan the card instead of guessing the set from the photo.',
@@ -1575,7 +1575,7 @@ export const guides: Guide[] = [
       steps: [
         { name: 'Photograph the card', text: 'Include the borders. Foil and colorways are how parallels differ.' },
         { name: 'Confirm identification', text: 'Start identification, then check set, number, and variant against the physical card.' },
-        { name: 'Read comps', text: 'Use the eBay-based estimate and range. Save the card if it belongs in the vault.' },
+        { name: 'Read comps', text: 'Read the estimated value, then the range of active eBay listings. Save the card if it belongs in the vault.' },
       ],
     },
     faqs: [
@@ -1585,7 +1585,7 @@ export const guides: Guide[] = [
       },
       {
         q: 'Does the scanner work on vintage basketball cards?',
-        a: 'It is trained across eras, including older Topps and Fleer issues. Survival and grade matter more on vintage than on a modern parallel, so after the ID, look at corners and surface before you treat the estimate as a sale price.',
+        a: 'It reads older Topps and Fleer issues as well as modern ones. Survival and grade matter more on vintage than on a modern parallel, so after the ID, look at corners and surface before you treat the estimate as a sale price.',
       },
     ],
     sections: [
@@ -1602,11 +1602,11 @@ export const guides: Guide[] = [
         ],
         figure: {
           shot: 5,
-          caption: 'Collection list with Jordan, Wembanyama, and Messi rows, condition labels, and value ranges',
+          caption: 'Collection screen with folders for rookies, basketball, and football, each with a card count and value',
         },
         cta: {
           title: 'Scan an NBA card',
-          text: 'Free on the App Store. Photograph a basketball card and see the identification plus an eBay-based estimate.',
+          text: 'Free on the App Store. Photograph a basketball card and see the identification, an estimated value, and active eBay listings.',
         },
       },
       {
@@ -1634,7 +1634,7 @@ export const guides: Guide[] = [
     title: 'What Baseball Cards Are Worth Money? A Checklist',
     metaTitle: 'What Baseball Cards Are Worth Money? 7 Signs to Check',
     description:
-      'Not every old card is valuable. Check these signs, from rookie cards to condition, then scan the card to see what it actually sold for on eBay.',
+      'Not every old card is valuable. Check these signs, from rookie cards to condition, then scan the card for an estimate and check what it sold for on eBay.',
     eyebrow: 'Baseball checklist',
     lede: 'A pile of cards is not a price list. These seven signs tell you which baseball cards deserve a sold-price lookup, and which ones are usually commons.',
     directAnswer:
@@ -1648,10 +1648,10 @@ export const guides: Guide[] = [
       'Checklist-style illustration of baseball cards and a scan frame on a navy and green field',
     ),
     datePublished: '2026-10-22',
-    dateModified: '2026-10-22',
+    dateModified: D,
     related: ['/baseball-card-values', '/sports-card-worth', '/baseball-card-scanner', '/sports-card-grading'],
     sources: [
-      { name: 'CardSense App Store listing (checked October 22, 2026)', url: 'https://apps.apple.com/app/id6757801294' },
+      { name: 'CardSense App Store listing (checked December 28, 2026)', url: 'https://apps.apple.com/app/id6757801294' },
       { name: 'eBay sports card price guide', url: 'https://pages.ebay.com/price-guide/' },
     ],
     faqs: [
@@ -1670,7 +1670,7 @@ export const guides: Guide[] = [
       },
       {
         q: 'Where can I see what a baseball card sold for?',
-        a: 'Look at completed sales of the same card in similar condition, not asking prices. CardSense identifies the card from a photo and shows an estimate from recent eBay sales, with average, median, range, and price history.',
+        a: 'Look at completed sales of the same card in similar condition, not asking prices. CardSense identifies the card from a photo and shows an estimated value, plus active eBay listings. Those are asking prices, so use eBay sold listings for the sale price.',
         learnMore: { href: '/sports-card-prices', label: 'How to check sports card prices' },
       },
       {
@@ -1740,11 +1740,11 @@ export const guides: Guide[] = [
         h2: 'How to check what your card sold for',
         paras: [
           'Identify the exact card (player, year, set, number, parallel). Judge condition honestly. Then compare recent sold prices for that version, reading the average, median, and range instead of one outlier. <a href="/sports-card-prices">How to check sports card prices</a> walks through those numbers.',
-          'If you would rather skip the manual search, <a href="/baseball-card-scanner">scan baseball cards</a> with CardSense. The app reads player, team, year, set, card number, and rarity, including rookies, inserts, parallels, autographs, and memorabilia, then shows an estimate from recent eBay sales.',
+          'To skip the manual identification, <a href="/baseball-card-scanner">scan baseball cards</a> with CardSense. The app reads player, team, year, set, card number, and rarity, including rookies, inserts, parallels, autographs, and memorabilia, then shows an estimated value and active eBay listings to compare.',
         ],
         cta: {
-          title: 'Scan the card to see live eBay value',
-          text: 'Photograph a baseball card. CardSense identifies it and shows an estimate from recent eBay sales, with average, median, range, and price history.',
+          title: 'Scan the card to see its value and live eBay listings',
+          text: 'Photograph a baseball card. CardSense identifies it and shows an estimated value, plus active eBay listings with their price range.',
         },
       },
       {

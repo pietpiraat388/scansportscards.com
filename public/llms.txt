@@ -1,13 +1,17 @@
 # CardSense: Sports Card Scanner
 
-> CardSense is a free iPhone app that identifies any sports card from a photo and shows its estimated market value based on recent eBay sales. It supports baseball, basketball, football, hockey, and soccer cards, and includes collection management with automatic value tracking.
+> CardSense is a free iPhone app that identifies any sports card from a photo and shows its estimated market value, with active eBay listings to compare. It supports baseball, basketball, football, hockey, and soccer cards, and includes collection management with an automatic value total.
 
 Key facts:
 - App Store: https://apps.apple.com/app/id6757801294
-- Platform: iPhone (iOS 18.2+), free download with optional premium upgrade
-- Identification: AI trained on 5,000+ card types from Topps, Panini, Upper Deck, and more; recognizes rookies, inserts, parallels, autographs, and memorabilia cards; detects variants, serial numbers, and condition grades
-- Pricing data: estimated values from recent eBay sales with average, median, price range, sales velocity, and price history charts
-- Collection: unlimited saved cards, custom folders, notes, search, automatic total collection value
+- Platform: iPhone (iOS 18.2+), free download with a limited number of scans; an optional premium upgrade adds unlimited scans and the full collection
+- Identification: AI reads player, team, year, set, card number, and rarity from a photo of cards from Topps, Panini, Upper Deck, Bowman, and more; recognizes rookies, inserts, parallels, autographs, numbered cards, and memorabilia cards
+- Estimated value: an AI estimate for the scanned card, not an appraisal
+- Pricing data: active eBay listings of comparable cards with an indicative asking price, price range, number of matches, and match quality. These are asking prices; the app does not show sold prices
+- Condition: an AI estimate from the photo, not a professional grade
+- Collection: custom folders, notes, search, sport filter, automatic total collection value, and a chart of that total over time
+- Languages: 13, including English, Spanish, French, German, and Japanese
+- App version described here: 1.2.0 (checked December 28, 2026)
 - Android: no Google Play listing (404)
 
 ## Guides
