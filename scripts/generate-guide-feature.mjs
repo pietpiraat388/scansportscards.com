@@ -59,6 +59,22 @@ const cardMotif = `
   </g>
 `;
 
+const gradingMotif = `
+  <g transform="translate(990 210) rotate(5)">
+    <rect x="0" y="0" width="360" height="504" rx="22" fill="#ffffff" fill-opacity="0.94"/>
+    <rect x="34" y="34" width="292" height="436" rx="10" fill="#1554f0" fill-opacity="0.2"/>
+    <circle cx="180" cy="190" r="62" fill="#0a1a33" fill-opacity="0.28"/>
+    <path d="M 74 400 q 0 -120 106 -120 q 106 0 106 120 z" fill="#0a1a33" fill-opacity="0.28"/>
+    <g stroke="#FFC857" stroke-width="4" stroke-dasharray="14 10" fill="none">
+      <path d="M 34 -50 v 604 M 326 -50 v 604 M -50 34 h 460 M -50 470 h 460"/>
+    </g>
+    <g stroke="#FFC857" stroke-width="8" fill="none">
+      <circle cx="0" cy="0" r="30"/><circle cx="360" cy="0" r="30"/>
+      <circle cx="0" cy="504" r="30"/><circle cx="360" cy="504" r="30"/>
+    </g>
+  </g>
+`;
+
 const pages = [
   {
     slug: 'baseball-cards-worth-money',
@@ -117,6 +133,15 @@ const pages = [
     c1: '#4A3728',
     c2: '#8B6914',
     motif: cardMotif,
+  },
+  {
+    slug: 'card-grading-app',
+    title: 'Card Grading Apps',
+    subtitle: 'What an AI card grader can and cannot see',
+    c1: '#0A1A33',
+    c2: '#0B3BD6',
+    motif: gradingMotif,
+    frameLeft: 40,
   },
 ];
 

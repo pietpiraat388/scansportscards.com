@@ -22,6 +22,7 @@ Built with Astro as a fully static site. The only client-side JavaScript is the 
 | `/soccer-card-values` | Guide targeting "soccer card values" |
 | `/sports-card-grading` | Guide targeting "sports card grading" / "is grading worth it" |
 | `/best-sports-card-scanner-app` | Comparison: CardSense, CollX, Ludex, StarSnap |
+| `/card-grading-app` | Comparison of five AI card grading apps, and why an estimate is not a PSA grade |
 | `/baseball-card-scanner` | Scan baseball cards from a photo |
 | `/football-cards-worth-money` | Guide targeting "football cards worth money" / "how much is my football card worth" |
 | `/football-card-scanner` | Scan NFL cards from a photo |
