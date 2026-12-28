@@ -17,7 +17,7 @@ function splitTitle(title, max = 22) {
   return [words.slice(0, mid).join(' '), words.slice(mid).join(' ')];
 }
 
-function featureSvg({ title, subtitle, c1, c2, motif }) {
+function featureSvg({ title, subtitle, c1, c2, motif, frameLeft = 136 }) {
   const lines = splitTitle(title);
   const titleSpans = lines
     .map((l, i) => `<tspan x="88" dy="${i === 0 ? 0 : 70}">${esc(l)}</tspan>`)
@@ -34,8 +34,8 @@ function featureSvg({ title, subtitle, c1, c2, motif }) {
   <g stroke="#ffffff" stroke-opacity="0.35" stroke-width="12" fill="none" stroke-linecap="round">
     <path d="M 1400 120 h -80 M 1400 120 v 80"/>
     <path d="M 1400 900 h -80 M 1400 900 v -80"/>
-    <path d="M 136 120 h 80 M 136 120 v 80"/>
-    <path d="M 136 900 h 80 M 136 900 v -80"/>
+    <path d="M ${frameLeft} 120 h 80 M ${frameLeft} 120 v 80"/>
+    <path d="M ${frameLeft} 900 h 80 M ${frameLeft} 900 v -80"/>
   </g>
   ${motif}
   <text x="88" y="200" font-family="Helvetica, Arial, sans-serif" font-size="36" font-weight="bold" fill="#CFE0FF">CardSense</text>
@@ -67,6 +67,16 @@ const pages = [
     c1: '#0B3BD6',
     c2: '#1F6B3A',
     motif: cardMotif,
+  },
+  {
+    slug: 'football-cards-worth-money',
+    title: 'Football Cards Worth Money',
+    subtitle: 'Dated sales, and how to check your card',
+    c1: '#0A1A33',
+    c2: '#1F6B3A',
+    motif: cardMotif,
+    // The default 136 runs the corner mark through the CardSense wordmark at x 88.
+    frameLeft: 40,
   },
   {
     slug: 'rookie-card-values',

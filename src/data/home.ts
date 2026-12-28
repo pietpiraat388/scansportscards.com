@@ -126,7 +126,7 @@ export const home = {
       {
         emoji: '🏈',
         h3: 'Football cards',
-        html: 'Identify NFL cards, including autographs and numbered parallels. <a href="/football-card-scanner">Football card scanner</a> walkthrough and <a href="/football-card-values">football card values</a>.',
+        html: 'Identify NFL cards, including autographs and numbered parallels. <a href="/football-card-scanner">Football card scanner</a> walkthrough, <a href="/football-card-values">football card values</a>, and <a href="/football-cards-worth-money">football cards worth money</a>.',
       },
       {
         emoji: '🏒',
