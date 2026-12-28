@@ -17,7 +17,7 @@ function splitTitle(title, max = 22) {
   return [words.slice(0, mid).join(' '), words.slice(mid).join(' ')];
 }
 
-function featureSvg({ title, subtitle, c1, c2, motif, frameLeft = 136 }) {
+function featureSvg({ title, subtitle, c1, c2, motif, frameLeft = 136, siteY = 940 }) {
   const lines = splitTitle(title);
   const titleSpans = lines
     .map((l, i) => `<tspan x="88" dy="${i === 0 ? 0 : 70}">${esc(l)}</tspan>`)
@@ -42,7 +42,7 @@ function featureSvg({ title, subtitle, c1, c2, motif, frameLeft = 136 }) {
   <text x="88" y="248" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#9FC0FF">Sports Card Scanner</text>
   <text x="88" y="${titleY}" font-family="Helvetica, Arial, sans-serif" font-size="64" font-weight="bold" fill="#ffffff">${titleSpans}</text>
   <text x="88" y="${titleY + (lines.length > 1 ? 70 : 0) + 64}" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#CFE0FF">${esc(subtitle)}</text>
-  <text x="88" y="940" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#9FC0FF">scansportscards.com</text>
+  <text x="88" y="${siteY}" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#9FC0FF">scansportscards.com</text>
 </svg>`;
 }
 
@@ -56,6 +56,22 @@ const cardMotif = `
   <g transform="translate(1180 300) rotate(10)">
     <rect x="0" y="0" width="240" height="334" rx="16" fill="#ffffff" fill-opacity="0.78"/>
     <rect x="16" y="16" width="208" height="186" rx="8" fill="#a97b1f" fill-opacity="0.28"/>
+  </g>
+`;
+
+const gradingMotif = `
+  <g transform="translate(990 210) rotate(5)">
+    <rect x="0" y="0" width="360" height="504" rx="22" fill="#ffffff" fill-opacity="0.94"/>
+    <rect x="34" y="34" width="292" height="436" rx="10" fill="#1554f0" fill-opacity="0.2"/>
+    <circle cx="180" cy="190" r="62" fill="#0a1a33" fill-opacity="0.28"/>
+    <path d="M 74 400 q 0 -120 106 -120 q 106 0 106 120 z" fill="#0a1a33" fill-opacity="0.28"/>
+    <g stroke="#FFC857" stroke-width="4" stroke-dasharray="14 10" fill="none">
+      <path d="M 34 -50 v 604 M 326 -50 v 604 M -50 34 h 460 M -50 470 h 460"/>
+    </g>
+    <g stroke="#FFC857" stroke-width="8" fill="none">
+      <circle cx="0" cy="0" r="30"/><circle cx="360" cy="0" r="30"/>
+      <circle cx="0" cy="504" r="30"/><circle cx="360" cy="504" r="30"/>
+    </g>
   </g>
 `;
 
@@ -117,6 +133,17 @@ const pages = [
     c1: '#4A3728',
     c2: '#8B6914',
     motif: cardMotif,
+  },
+  {
+    slug: 'card-grading-app',
+    title: 'Card Grading Apps',
+    subtitle: 'What an AI card grader can and cannot see',
+    c1: '#0A1A33',
+    c2: '#0B3BD6',
+    motif: gradingMotif,
+    frameLeft: 40,
+    // The phone layout crops the image to 16:9, which cuts through a line at 940.
+    siteY: 850,
   },
 ];
 

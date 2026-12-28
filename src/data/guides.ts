@@ -467,6 +467,7 @@ export const guides: Guide[] = [
         h2: 'This app does not grade cards',
         paras: [
           'CardSense identifies a card and estimates a market value. It does not replace PSA, BGS, or SGC. Use the scan to decide whether a card is even in the conversation, then look at graded comps if the raw number is high enough.',
+          'Some other apps do estimate a grade from a photo. Our comparison of <a href="/card-grading-app">card grading apps</a> explains what those estimates can and cannot tell you.',
         ],
       },
       {
@@ -1159,7 +1160,7 @@ export const guides: Guide[] = [
       {
         h2: 'What "best" cannot mean, plus accuracy and the hardware red herring',
         paras: [
-          'Google for this query is a pile of App Store listings, Reddit threads, and each company\'s own site. There is no independent lab score. Accuracy claims in marketing copy are not something this page will repeat as fact. A useful comparison is jobs: marketplace, TCG, grading guidance, or a clean identify-and-track loop on iPhone.',
+          'Google for this query is a pile of App Store listings, Reddit threads, and each company\'s own site. There is no independent lab score. Accuracy claims in marketing copy are not something this page will repeat as fact. A useful comparison is jobs: marketplace, TCG, grading guidance, or a clean identify-and-track loop on iPhone. If you want an estimated grade from a photo, compare <a href="/card-grading-app">AI card grading apps</a> instead.',
           'CardSense does not buy or sell cards, does not scan Pokémon, and does not run on Android. If those are requirements, pick the app that lists them. If you want eBay-based comps and a vault after the scan, stay. The rest of this site is the method behind the numbers: <a href="/sports-card-prices">sold prices</a>, <a href="/sports-card-value">the five value factors</a>, and <a href="/sports-card-grading">when grading pays</a>.',
           'Identification is hardest on parallels that differ in a thin foil line. The workable habit is: scan, read the set line, then trust the comps. Reddit threads about "fastest scanner" are useful for software feel and less useful for a single accuracy percentage.',
           'Google also ranks physical document scanners for this query. Those machines digitize a collection. They do not identify a 1986 Fleer from a living-room photo. If you wanted a Fujitsu, you are on the wrong page. If you wanted a phone app, compare the four above and download the one whose after-scan job matches yours.',
@@ -1170,6 +1171,175 @@ export const guides: Guide[] = [
         paras: [
           'After you pick a scanner, the method still matters. Read <a href="/sports-card-prices">how to check sports card prices</a>, <a href="/sports-card-value">what determines sports card value</a>, and <a href="/sports-card-grading">when grading pays</a>. Sport-specific capture steps live on the <a href="/baseball-card-scanner">baseball card scanner</a>, <a href="/basketball-card-scanner">basketball card scanner</a>, and <a href="/football-card-scanner">football card scanner</a> pages.',
         ],
+      },
+    ],
+  },
+  {
+    slug: 'card-grading-app',
+    path: '/card-grading-app',
+    tag: 'AI grading apps',
+    title: 'Card Grading Apps: 5 AI Card Graders Compared',
+    metaTitle: 'Best Card Grading App (2026): 5 AI Card Graders Compared',
+    description:
+      'What an AI card grader can and cannot see in a photo, five card grading apps compared from their own listings, and why an estimate is not a PSA grade.',
+    eyebrow: 'AI grading apps',
+    lede: 'A photo can tell you a lot about a card, but not everything a grader checks in hand. Here is what card grading apps do well, where they fall short, and how five of them differ.',
+    directAnswer:
+      'A card grading app uses AI to estimate a sports card\'s condition from photos, usually on a 1 to 10 scale. It is a pre-check, not an official grade: only a company such as PSA, BGS, SGC, or CGC can grade and seal your card. The best card grading app is the one that covers your sport and explains its score.',
+    cardTitle: 'Card grading apps: 5 AI graders compared',
+    cardText:
+      'What AI card graders can see in a photo, how five apps compare, and why an estimate is not a PSA grade.',
+    featuredOnHome: false,
+    featureImage: feat(
+      'card-grading-app',
+      'Illustration of a sports card inside a scan frame with guide lines on its borders and corners',
+    ),
+    datePublished: '2026-12-28',
+    dateModified: '2026-12-28',
+    related: ['/sports-card-grading', '/best-sports-card-scanner-app', '/sports-card-prices'],
+    sources: [
+      { name: 'Binder AI on the App Store (checked December 28, 2026)', url: 'https://apps.apple.com/us/app/binder-ai-card-grading-tool/id6744124434' },
+      { name: 'Binder AI on Google Play (checked December 28, 2026)', url: 'https://play.google.com/store/apps/details?id=com.globaldominance.binder' },
+      { name: 'Card Grader Pro on the App Store (checked December 28, 2026)', url: 'https://apps.apple.com/us/app/card-grader-pro/id6743489803' },
+      { name: 'Card Grader Pro on Google Play (checked December 28, 2026)', url: 'https://play.google.com/store/apps/details?id=com.danielyaakob.packFresh' },
+      { name: 'CardGrader.AI on the App Store (checked December 28, 2026)', url: 'https://apps.apple.com/us/app/cardgrader-ai-card-scanner/id6760194903' },
+      { name: 'CardGrader.AI on Google Play (checked December 28, 2026)', url: 'https://play.google.com/store/apps/details?id=com.cardgrader.card_grader_app' },
+      { name: 'Cardly AI on the App Store (checked December 28, 2026)', url: 'https://apps.apple.com/us/app/cardly-ai-sports-card-scanner/id6747571942' },
+      { name: 'Cardly AI on Google Play (checked December 28, 2026)', url: 'https://play.google.com/store/apps/details?id=com.cardidentifier' },
+      { name: 'Digital Grading Co on the App Store (checked December 28, 2026)', url: 'https://apps.apple.com/us/app/digital-grading-co/id1594172751' },
+      { name: 'Digital Grading Co on Google Play (checked December 28, 2026)', url: 'https://play.google.com/store/apps/details?id=com.dominicapps.dgc' },
+      { name: 'PSA grading standards (checked December 28, 2026)', url: 'https://www.psacard.com/gradingstandards' },
+      { name: 'PSA app on the App Store (checked December 28, 2026)', url: 'https://apps.apple.com/us/app/psa-card-tracking-grading/id996239729' },
+      { name: 'CardSense on the App Store (checked December 28, 2026)', url: 'https://apps.apple.com/app/id6757801294' },
+    ],
+    faqs: [
+      {
+        q: 'What is the best card grading app?',
+        a: 'There is no independent ranking to point to, so pick by job. Binder AI lists a 1 to 10 estimate with four subgrades. Card Grader Pro adds a paid human review. CardGrader.AI lists live grading and a free first scan. Cardly AI is built mainly for sports cards. Digital Grading Co sells detailed condition reports. We compared their store listings; we did not test the apps.',
+      },
+      {
+        q: 'Can an app give my card a PSA grade?',
+        a: 'No. Only PSA can give a PSA grade, and it does so after examining the card itself. An app gives an estimate from photos. Card Grader Pro, CardGrader.AI, and Binder AI all say in their own listings that an official grade can differ.',
+        learnMore: { href: '/sports-card-grading', label: 'How official card grading works' },
+      },
+      {
+        q: 'How accurate are AI card graders?',
+        a: 'The accuracy figures we found come mostly from companies that sell AI grading, so treat any percentage with care. The estimate depends on your photo: glare, shadow, a sleeve, or a tilted camera can hide a flaw or create one. Check centering and corners yourself before you act on the number.',
+      },
+      {
+        q: 'Is there a free AI card grader?',
+        a: 'All five apps are free to download, but the grading itself often is not. CardGrader.AI lists a free first scan. Digital Grading Co says its grading report requires an in-app purchase. Binder AI and Cardly AI say scanning requires a subscription. Card Grader Pro does not state its limits in the listing text.',
+      },
+      {
+        q: 'Does CardSense grade cards?',
+        a: 'No. CardSense identifies a sports card, estimates its value, and suggests a condition, such as Near Mint, from the photo. That is an AI estimate, not a 1 to 10 grade. Use one of the apps above for an estimated grade, or a grading company for an official one.',
+      },
+      {
+        q: 'Should I use a grading app before sending a card to PSA?',
+        a: 'It can help you rule cards out. If the estimate or your own check shows a clear flaw, you may save a fee. A high estimate is weaker evidence, because the flaws that lower a grade are often the ones a photo misses. Run the costs before you submit.',
+        learnMore: { href: '/card-grading-calculator', label: 'Check if a card is worth grading' },
+      },
+    ],
+    sections: [
+      {
+        h2: 'Disclosure: CardSense is ours, and it is not a card grader',
+        paras: [
+          'This site belongs to CardSense, an iPhone app that identifies sports cards and estimates their value and condition. It does not give a 1 to 10 grade after a scan, so it is not one of the five apps compared here. The links to them are not affiliate links. We read their public store listings on December 28, 2026, and did not test how well they grade.',
+        ],
+      },
+      {
+        h2: 'What an AI card grader can and cannot do',
+        paras: [
+          'Official graders and grading apps look at the same four things: centering, corners, edges, and surface. The difference is that an app only has your photo.',
+        ],
+        table: {
+          headers: ['What is checked', 'What a photo can show', 'What it can miss'],
+          rows: [
+            ['Centering', 'Border widths, if the photo is straight and shows all four sides', 'A tilted camera makes a centered card look off'],
+            ['Corners', 'Obvious wear, dings, and whitening', 'Light fraying that needs magnification'],
+            ['Edges', 'Clear chipping, mostly on dark borders', 'Small nicks hidden by a sleeve or shadow'],
+            ['Surface', 'Creases, stains, and deep scratches', 'Fine scratches, dents, and print lines that only show when you tilt the card'],
+            ['Authenticity', 'An obviously wrong design or text', 'Trimming, recoloring, and good counterfeits'],
+          ],
+        },
+      },
+      {
+        h2: 'Five card grading apps at a glance',
+        paras: [
+          'Every fact below is what the app says about itself in its store listing. The order is alphabetical, not a ranking. All five are free to download and listed for both iPhone and Android. Prices and limits change, so open the store page before you pay.',
+        ],
+        table: {
+          headers: ['App', 'Estimated grade', 'What you pay for'],
+          rows: [
+            ['Binder AI', '1 to 10, plus four subgrades', 'Scanning needs a subscription'],
+            ['Card Grader Pro', 'Instant AI grade', 'Human review is an upgrade; AI limits not stated'],
+            ['CardGrader.AI', 'Live grade, plus subgrades', 'First scan is free; later price not stated'],
+            ['Cardly AI', 'Quick estimate', 'Scanning and prices need a subscription'],
+            ['Digital Grading Co', 'AI condition report', 'The report is an in-app purchase'],
+          ],
+        },
+        h3s: [
+          {
+            h3: 'Which one fits you',
+            paras: ['Start from what you want to do with the estimate, then check the price in the store before you subscribe.'],
+            list: {
+              items: [
+                '<strong>You want to see why a card lost points:</strong> Binder AI lists notes and damage marks on the photo.',
+                '<strong>You want a person to look too:</strong> Card Grader Pro offers a human review. That is still not an official grade.',
+                '<strong>You want to try before you pay:</strong> CardGrader.AI lists a free first scan.',
+                '<strong>You collect mostly sports cards:</strong> Cardly AI says it is built primarily for them.',
+                '<strong>You want a written condition report:</strong> Digital Grading Co is built around one.',
+              ],
+            },
+          },
+          {
+            h3: 'Which sports they list',
+            paras: [
+              'Binder AI and CardGrader.AI name baseball, basketball, football, and hockey cards; Binder AI adds soccer and wrestling. Cardly AI and Digital Grading Co say they cover sports cards but do not name the sports. Card Grader Pro does not name any card types in its listing.',
+            ],
+          },
+          {
+            h3: 'What about the PSA app?',
+            paras: [
+              'PSA has its own app. Its listing covers scanning cards, tracking a collection, checking PSA labels, and sending cards in for grading. It does not list an AI grade estimate. The grade still comes from PSA after you submit the card.',
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Why an estimate is not a PSA grade',
+        answer:
+          'An AI estimate is a guess from a photo. A PSA grade is the result of an examination of the card itself, sealed in a holder with a certification number that a buyer can look up. An app\'s number does not come with that holder, so do not price or sell a raw card as if it had been graded.',
+        paras: [
+          'PSA\'s <a href="https://www.psacard.com/gradingstandards" rel="noopener">published standards</a> show how narrow the top grade is. A PSA 10 needs four perfectly sharp corners, full original gloss, no staining, and centering of about 55/45 on the front and 75/25 on the back. PSA also lets its graders allow a small variance for eye appeal, which is a judgment call.',
+          'If you do decide to submit, our guide to <a href="/sports-card-grading">sports card grading</a> covers the companies, tiers, and fees.',
+        ],
+      },
+      {
+        h2: 'How to get a more useful estimate',
+        paras: ['You control the photo, and the photo decides what the app can see.'],
+        list: {
+          ordered: true,
+          items: [
+            '<strong>Take the card out of its sleeve</strong> if you can do so safely, and lay it on a plain, dark surface.',
+            '<strong>Hold the phone flat above the card</strong> so the borders look straight and all four corners are in frame.',
+            '<strong>Use soft, even light.</strong> Turn off the flash and move until the glare is gone.',
+            '<strong>Photograph the front and the back</strong> if the app accepts both.',
+            '<strong>Scan the same card twice.</strong> If the two estimates differ, trust neither one too much.',
+            '<strong>Check it by hand.</strong> Tilt the card under a lamp and measure the borders yourself. Our <a href="/card-grading-calculator#centering-standards">centering standards table</a> shows what PSA, BGS, and CGC allow.',
+          ],
+        },
+      },
+      {
+        h2: 'Decide whether grading is worth the fee',
+        paras: [
+          'A good estimate does not mean you should submit. The card also has to be worth more graded than raw, after the fee and shipping. Put your numbers into the <a href="/card-grading-calculator">card grading calculator</a> and look at the result for one grade lower than the app suggested.',
+          'You need to know exactly which card you have before you can look up either price. If that is the missing step, a scanner is more useful than a grader. See our <a href="/best-sports-card-scanner-app">comparison of sports card scanner apps</a>.',
+        ],
+        cta: {
+          title: 'Not sure which card you have?',
+          text: 'CardSense identifies the player, set, year, and card number from a photo and shows an estimated value. It does not grade cards.',
+        },
       },
     ],
   },

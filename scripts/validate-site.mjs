@@ -159,6 +159,7 @@ for (const loc of locs) {
 const requiredLocs = [
   `${site}/baseball-cards-worth-money`,
   `${site}/football-cards-worth-money`,
+  `${site}/card-grading-app`,
   `${site}/rookie-card-values`,
   `${site}/rookie-card-values/aaron-judge`,
   `${site}/rookie-card-values/mike-trout`,
