@@ -13,7 +13,7 @@ export const calculatorPage = {
   lede: 'Enter the centering, the condition, a grading company, and what the card sells for raw and graded. You get a likely grade range, the profit or loss at each grade, the break-even price, and a straight answer.',
   ogImage: '/og/card-grading-calculator.png',
   datePublished: '2026-12-05',
-  dateModified: '2026-12-05',
+  dateModified: '2026-12-28',
   related: ['/sports-card-grading', '/sports-card-prices', '/sports-card-value'],
 };
 

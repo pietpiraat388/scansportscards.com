@@ -5,6 +5,7 @@ function feat(slug: string, alt: string): FeatureImage {
 }
 
 const D = '2026-10-22';
+const MODIFIED = '2026-12-28';
 
 export const rookieGuides: Guide[] = [
   {
@@ -14,21 +15,21 @@ export const rookieGuides: Guide[] = [
     title: 'Rookie Card Values: How to Identify and Price a Rookie',
     metaTitle: 'Rookie Card Values: Identify and Price Any Rookie Card',
     description:
-      'What makes a rookie card valuable, how to spot the real rookie of Judge, Trout, Jordan and Ruth, and how to see live eBay sold prices with a free scan.',
+      'What makes a rookie card valuable, how to spot the real rookie of Judge, Trout, Jordan and Ruth, how to check eBay sold prices, and what a free scan shows.',
     eyebrow: 'Rookie guide',
     lede: 'A rookie card is a specific issue, not a vibe. Name the set and the number first, then check what that exact version recently sold for.',
     directAnswer:
       'A rookie card\'s value depends on the player, the specific card, and its condition. The most valuable rookies are a star\'s earliest widely recognized card in high grade, especially serial-numbered parallels and autographs. Because prices change with every sale, check recent sold listings for the exact card and grade instead of trusting a printed price guide.',
     cardTitle: 'Rookie card values',
     cardText:
-      'How to tell a real rookie from a prospect card, what moves value, and how to check live eBay sold prices with a scan.',
+      'How to tell a real rookie from a prospect card, what moves value, and how to check eBay sold prices after a scan.',
     featuredOnHome: true,
     featureImage: feat(
       'rookie-card-values',
       'Gold-tinted illustration of stacked rookie cards and a scan frame on a deep blue field',
     ),
     datePublished: D,
-    dateModified: D,
+    dateModified: MODIFIED,
     related: [
       '/rookie-card-values/aaron-judge',
       '/rookie-card-values/mike-trout',
@@ -38,7 +39,7 @@ export const rookieGuides: Guide[] = [
       '/sports-card-grading',
     ],
     sources: [
-      { name: 'CardSense App Store listing (checked October 22, 2026)', url: 'https://apps.apple.com/app/id6757801294' },
+      { name: 'CardSense App Store listing (checked December 28, 2026)', url: 'https://apps.apple.com/app/id6757801294' },
       { name: 'eBay sports card price guide', url: 'https://pages.ebay.com/price-guide/' },
       { name: 'PSA CardFacts: 2017 Bowman Aaron Judge #32', url: 'https://www.psacard.com/cardfacts/baseball-cards/2017-bowman/aaron-judge-32/645215' },
       { name: 'PSA CardFacts: 2011 Topps Update Mike Trout #US175', url: 'https://www.psacard.com/cardfacts/baseball-cards/2011-topps-update/mike-trout-us175/650905' },
@@ -60,7 +61,7 @@ export const rookieGuides: Guide[] = [
       },
       {
         q: 'How do I check what my rookie card sold for?',
-        a: 'Identify year, set, card number, and any parallel or autograph. Then look at completed sales in similar condition. CardSense can run that lookup from a photo and show an estimate from recent eBay sales.',
+        a: 'Identify year, set, card number, and any parallel or autograph. Then look at completed sales in similar condition. CardSense can identify the card from a photo and show an estimated value with active eBay listings, which are asking prices.',
         learnMore: { href: '/sports-card-prices', label: 'How to check sports card prices' },
       },
     ],
@@ -77,7 +78,7 @@ export const rookieGuides: Guide[] = [
         h2: 'What drives rookie card value',
         paras: [
           'The player is first. A star or Hall of Famer carries demand; a cup-of-coffee rookie usually does not. Condition and grade come next: centering, corners, edges, and surface. Then scarcity: a serial-numbered parallel or an autograph is a different card from the unnumbered base. For when a slab is even worth the fee, see <a href="/sports-card-grading#grading-cost">how much grading costs</a>.',
-          'This hub does not publish dollar values. Sold prices move, and this site has no public price feed. Scan the card or search completed sales for the exact version and grade.',
+          'This hub does not publish dollar values. Sold prices move, and this site has no public price feed. Scan the card to identify it, then search completed sales for the exact version and grade.',
         ],
       },
       {
@@ -98,11 +99,11 @@ export const rookieGuides: Guide[] = [
         h2: 'How to check a rookie card sold price',
         paras: [
           'Write down year, set, number, and any parallel, autograph, or serial stamp. Compare completed sales of that version in similar condition. Read the average, median, and range. <a href="/sports-card-prices">Sports card prices</a> explains those numbers. For baseball stacks, the <a href="/baseball-cards-worth-money">what baseball cards are worth money</a> checklist is the filter before you price anything.',
-          'Or photograph the card. CardSense identifies player, year, set, number, and rarity, then shows an estimate from recent eBay sales. <a href="/baseball-card-scanner">Scan baseball cards</a> when the pile is Topps and Bowman; use the <a href="/basketball-card-scanner">basketball card scanner</a> for Jordan-era Fleer.',
+          'Or photograph the card. CardSense identifies player, year, set, number, and rarity, then shows an estimated value and active eBay listings to compare. <a href="/baseball-card-scanner">Scan baseball cards</a> when the pile is Topps and Bowman; use the <a href="/basketball-card-scanner">basketball card scanner</a> for Jordan-era Fleer.',
         ],
         cta: {
-          title: 'Scan your rookie card to see what it sold for on eBay',
-          text: 'Free on the App Store for iPhone. CardSense identifies the card and shows an estimate from recent eBay sales.',
+          title: 'Scan your rookie card to see its value and eBay listings',
+          text: 'Free on the App Store for iPhone. CardSense identifies the card and shows an estimated value and active eBay listings to compare.',
         },
       },
     ],
@@ -114,11 +115,11 @@ export const rookieGuides: Guide[] = [
     title: 'Aaron Judge Rookie Card: Which One Is It and What Moves Its Value',
     metaTitle: 'Aaron Judge Rookie Card Guide: Key Cards & Value Tips',
     description:
-      'Which Aaron Judge cards PSA lists as 2017 rookies, how to tell Bowman from Update, and how to scan for live eBay sold prices.',
+      'Which Aaron Judge cards PSA lists as 2017 rookies, how to tell Bowman from Update, and how to check eBay sold prices after a scan.',
     eyebrow: 'Aaron Judge',
     lede: 'Judge has more than one 2017 card collectors call a rookie. PSA records name the set and the number. Use those, then check sold comps for that exact version.',
     directAnswer:
-      'PSA records list several 2017 Aaron Judge issues collectors treat as rookies, including 2017 Bowman #32, 2017 Bowman Chrome #56, 2017 Topps #287, and 2017 Topps Update #US1. They are different cards. Identify the set line and number, then scan or search sold listings for that version. This page does not publish a dollar value.',
+      'PSA records list several 2017 Aaron Judge issues collectors treat as rookies, including 2017 Bowman #32, 2017 Bowman Chrome #56, 2017 Topps #287, and 2017 Topps Update #US1. They are different cards. Identify the set line and number, then search sold listings for that version, or scan the card for an estimate. This page does not publish a dollar value.',
     cardTitle: 'Aaron Judge rookie card',
     cardText: 'PSA-cited 2017 Bowman, Bowman Chrome, Topps, and Topps Update issues, plus what to confirm before you price one.',
     featuredOnHome: false,
@@ -127,7 +128,7 @@ export const rookieGuides: Guide[] = [
       'Navy and white illustrated baseball card frames for an Aaron Judge rookie identification guide',
     ),
     datePublished: D,
-    dateModified: D,
+    dateModified: MODIFIED,
     related: ['/rookie-card-values', '/baseball-card-scanner', '/baseball-cards-worth-money', '/sports-card-grading'],
     sources: [
       { name: 'PSA CardFacts: 2017 Bowman Aaron Judge #32', url: 'https://www.psacard.com/cardfacts/baseball-cards/2017-bowman/aaron-judge-32/645215' },
@@ -149,7 +150,7 @@ export const rookieGuides: Guide[] = [
       },
       {
         q: 'How do I check what my Judge card sold for?',
-        a: 'Confirm year, set, and number, including Chrome versus paper. Then compare recent sold listings of that version in similar condition, or scan the card in CardSense to see an estimate from recent eBay sales.',
+        a: 'Confirm year, set, and number, including Chrome versus paper. Then compare recent sold listings of that version in similar condition. Scanning it in CardSense shows an estimated value and active eBay listings, not sold prices.',
       },
       {
         q: 'Should I grade an Aaron Judge rookie?',
@@ -187,8 +188,8 @@ export const rookieGuides: Guide[] = [
           'If you are deciding whether to submit, price it raw first and read <a href="/sports-card-grading#grading-cost">how much it costs to get cards graded</a>. For a broader baseball filter, use <a href="/baseball-cards-worth-money">what baseball cards are worth money</a>.',
         ],
         cta: {
-          title: 'Scan your Aaron Judge card to see what it sold for on eBay',
-          text: 'Photograph the card. CardSense identifies the set and number, then shows an estimate from recent eBay sales.',
+          title: 'Scan your Aaron Judge card to see its value and eBay listings',
+          text: 'Photograph the card. CardSense identifies the set and number, then shows an estimated value and active eBay listings to compare.',
         },
       },
     ],
@@ -200,7 +201,7 @@ export const rookieGuides: Guide[] = [
     title: 'Mike Trout Rookie Card: Which One Is It and What Moves Its Value',
     metaTitle: 'Mike Trout Rookie Card Guide: Key Cards & Value Tips',
     description:
-      'PSA-cited Mike Trout cards from 2009 Bowman Chrome Draft and 2011 Topps Update, plus how to check live eBay sold prices.',
+      'PSA-cited Mike Trout cards from 2009 Bowman Chrome Draft and 2011 Topps Update, plus how to check eBay sold prices.',
     eyebrow: 'Mike Trout',
     lede: 'Trout\'s first Bowman Chrome autograph and his 2011 flagship rookies are different cards. PSA names the sets. Sold listings settle the rest.',
     directAnswer:
@@ -213,7 +214,7 @@ export const rookieGuides: Guide[] = [
       'Red and navy illustrated card frames for a Mike Trout rookie identification guide',
     ),
     datePublished: D,
-    dateModified: D,
+    dateModified: MODIFIED,
     related: ['/rookie-card-values', '/baseball-card-scanner', '/baseball-cards-worth-money', '/sports-card-grading'],
     sources: [
       { name: 'PSA CardFacts: 2011 Topps Update Mike Trout #US175', url: 'https://www.psacard.com/cardfacts/baseball-cards/2011-topps-update/mike-trout-us175/650905' },
@@ -234,7 +235,7 @@ export const rookieGuides: Guide[] = [
       },
       {
         q: 'How do I check what my Trout card sold for?',
-        a: 'Confirm whether you hold the 2009 Bowman Chrome Draft autograph or a 2011 paper or Chrome rookie, including any parallel. Then compare recent sold listings of that version, or scan it in CardSense.',
+        a: 'Confirm whether you hold the 2009 Bowman Chrome Draft autograph or a 2011 paper or Chrome rookie, including any parallel. Then compare recent sold listings of that version. Scanning it in CardSense shows an estimated value and active eBay listings, not sold prices.',
       },
       {
         q: 'Do Trout parallels matter that much?',
@@ -267,12 +268,12 @@ export const rookieGuides: Guide[] = [
       {
         h2: 'What moves the price',
         paras: [
-          'First-card autograph versus flagship 2011 rookie is the first split. Grade and chrome borders are the next: PSA\'s articles flag black borders and gloss as condition traps. A parallel with a tiny print run is a third split. This page does not quote the sale prices that appear on those PSA pages, because they age. Check recent sold listings for the exact card, or <a href="/baseball-card-scanner">scan baseball cards</a> and read the eBay estimate.',
+          'First-card autograph versus flagship 2011 rookie is the first split. Grade and chrome borders are the next: PSA\'s articles flag black borders and gloss as condition traps. A parallel with a tiny print run is a third split. This page does not quote the sale prices that appear on those PSA pages, because they age. Check recent sold listings for the exact card, or <a href="/baseball-card-scanner">scan baseball cards</a> and compare the estimated value with those sales.',
           'Grading only makes sense after you compare raw and graded comps and the current fee. See <a href="/sports-card-grading#grading-cost">card grading cost</a>. Back to the <a href="/rookie-card-values">rookie card values</a> hub for the method that applies to every player.',
         ],
         cta: {
-          title: 'Scan your Mike Trout card to see what it sold for on eBay',
-          text: 'Photograph the card. CardSense identifies the set and number, then shows an estimate from recent eBay sales.',
+          title: 'Scan your Mike Trout card to see its value and eBay listings',
+          text: 'Photograph the card. CardSense identifies the set and number, then shows an estimated value and active eBay listings to compare.',
         },
       },
     ],
@@ -284,7 +285,7 @@ export const rookieGuides: Guide[] = [
     title: 'Michael Jordan Rookie Card: Which One Is It and What Moves Its Value',
     metaTitle: 'Michael Jordan Rookie Card Guide: Key Cards & Value Tips',
     description:
-      'PSA identifies 1986 Fleer #57 as the Jordan rookie, warns it is heavily faked, and explains condition traps. Scan for live sold prices.',
+      'PSA identifies 1986 Fleer #57 as the Jordan rookie, warns it is heavily faked, and explains condition traps. Scan yours, then check eBay sold prices.',
     eyebrow: 'Michael Jordan',
     lede: 'The hobby\'s most famous basketball rookie is also the one PSA calls the most heavily counterfeited. Name 1986 Fleer #57, then prove it is real.',
     directAnswer:
@@ -297,7 +298,7 @@ export const rookieGuides: Guide[] = [
       'Red and black illustrated basketball card frames for a Michael Jordan rookie identification guide',
     ),
     datePublished: D,
-    dateModified: D,
+    dateModified: MODIFIED,
     related: ['/rookie-card-values', '/basketball-card-scanner', '/basketball-card-values', '/sports-card-grading'],
     sources: [
       { name: 'PSA CardFacts: 1986 Fleer Michael Jordan #57', url: 'https://www.psacard.com/cardfacts/basketball-cards/1986-fleer/michael-jordan-57/5003' },
@@ -317,7 +318,7 @@ export const rookieGuides: Guide[] = [
       },
       {
         q: 'How do I check what my Jordan card sold for?',
-        a: 'Confirm it is 1986 Fleer #57, not a later insert or a sticker. Then compare recent sold listings in the same condition or grade, or scan the card. This page will not quote a number that will be stale next month.',
+        a: 'Confirm it is 1986 Fleer #57, not a later insert or a sticker. Then compare recent sold listings in the same condition or grade. Scanning it in CardSense shows an estimated value and active eBay listings, not sold prices. This page will not quote a number that will be stale next month.',
       },
       {
         q: 'Is a reprint the same as the rookie?',
@@ -350,11 +351,11 @@ export const rookieGuides: Guide[] = [
         h2: 'What moves the price',
         paras: [
           'PSA\'s Fleer set article says centering and chipping on the colored borders are the two main condition problems, and that the slightest touch can show white cardboard under the ink. The Jordan collecting article makes the same point: fragile red and blue borders and poor centering make top-grade copies hard to find. Grade gaps on this card are the market. This page will not paste auction results from CardFacts, because those results are dated the day they print.',
-          'Check recent sold listings for the exact grade, or scan the card and then sanity-check the comps. If you are considering a slab, read <a href="/sports-card-grading#grading-cost">how much grading costs</a> first. Condition work on this issue is not optional. Back to <a href="/rookie-card-values">rookie card values</a> or <a href="/basketball-card-values">basketball card values</a> for the wider method.',
+          'Check recent sold listings for the exact grade. A scan gives you an estimate to compare with those sales. If you are considering a slab, read <a href="/sports-card-grading#grading-cost">how much grading costs</a> first. Condition work on this issue is not optional. Back to <a href="/rookie-card-values">rookie card values</a> or <a href="/basketball-card-values">basketball card values</a> for the wider method.',
         ],
         cta: {
-          title: 'Scan your Michael Jordan card to see what it sold for on eBay',
-          text: 'Photograph the card. CardSense identifies the set and number, then shows an estimate from recent eBay sales.',
+          title: 'Scan your Michael Jordan card to see its value and eBay listings',
+          text: 'Photograph the card. CardSense identifies the set and number, then shows an estimated value and active eBay listings to compare.',
         },
       },
     ],
@@ -366,7 +367,7 @@ export const rookieGuides: Guide[] = [
     title: 'Babe Ruth Rookie Card: Which One Is It and What Moves Its Value',
     metaTitle: 'Babe Ruth Rookie Card Guide: Key Cards & Value Tips',
     description:
-      'PSA explains why the Sporting News Babe Ruth is the rookie and the 1914 Baltimore News card is a pre-rookie. Scan later issues for live comps.',
+      'PSA explains why the Sporting News Babe Ruth is the rookie and the 1914 Baltimore News card is a pre-rookie. Scan later issues to see active eBay listings.',
     eyebrow: 'Babe Ruth',
     lede: 'There is no single card every collector agrees is "the" Ruth rookie. PSA published the argument, and it names two different issues with two different jobs.',
     directAnswer:
@@ -379,7 +380,7 @@ export const rookieGuides: Guide[] = [
       'Sepia illustrated vintage card frames for a Babe Ruth rookie identification guide',
     ),
     datePublished: D,
-    dateModified: D,
+    dateModified: MODIFIED,
     related: ['/rookie-card-values', '/baseball-card-scanner', '/baseball-cards-worth-money', '/sports-card-grading'],
     sources: [
       { name: 'PSA CardFacts: 1915/16 M101-5 Sporting News Babe Ruth #151', url: 'https://www.psacard.com/cardfacts/baseball-cards/1915-16-m101-5-sporting-news/babe-ruth-151/20146' },
@@ -398,7 +399,7 @@ export const rookieGuides: Guide[] = [
       },
       {
         q: 'How do I check a later Ruth card I actually own?',
-        a: 'Most people asking this question do not hold 1914 or 1916 cardboard. Identify the year, set, and number on the card you have, then compare recent sold listings or scan it. Do not apply a headline about those two rarities to a 1930s gum card or a modern reprint.',
+        a: 'Most people asking this question do not hold 1914 or 1916 cardboard. Identify the year, set, and number on the card you have, then compare recent sold listings. Scanning it in CardSense shows an estimated value and active eBay listings, not sold prices. Do not apply a headline about those two rarities to a 1930s gum card or a modern reprint.',
       },
       {
         q: 'Are Ruth reprints common?',
@@ -435,8 +436,8 @@ export const rookieGuides: Guide[] = [
           'If you do hold period paper, get it authenticated. If you hold a later Ruth, price that later card with recent sold listings or a scan. <a href="/sports-card-grading#grading-cost">Grading fees</a> on a modern reprint are a different math problem than grading a 1916 issue. Return to the <a href="/rookie-card-values">rookie card values</a> hub or the <a href="/baseball-cards-worth-money">baseball checklist</a> for everyday cardboard.',
         ],
         cta: {
-          title: 'Scan your Babe Ruth card to see what it sold for on eBay',
-          text: 'If the card is a later licensed issue or a reprint, photograph it. CardSense identifies the set and shows an estimate from recent eBay sales.',
+          title: 'Scan your Babe Ruth card to see its value and eBay listings',
+          text: 'If the card is a later licensed issue or a reprint, photograph it. CardSense identifies the set and shows an estimated value and active eBay listings to compare.',
         },
       },
     ],

@@ -34,7 +34,7 @@ Built with Astro as a fully static site. The only client-side JavaScript is the 
 - Unique titles, meta descriptions, and canonical URLs per page.
 - Open Graph + Twitter cards. Homepage uses `public/og/home.png`; guides use unique 1536x1024 feature images.
 - JSON-LD: SoftwareApplication + WebSite + FAQPage (home), Article + BreadcrumbList + FAQPage (guides), HowTo on step-shaped guides.
-- `sitemap-index.xml` via @astrojs/sitemap, `robots.txt`, and `llms.txt` for AI crawlers.
+- `sitemap-index.xml` via @astrojs/sitemap, with `lastmod` from each page's `dateModified`, `robots.txt`, and `llms.txt` for AI crawlers.
 - Direct-answer blocks at the top of every guide for featured snippets and AI overviews.
 - App Store links carry a campaign name per place (`campaignUrl` in `src/lib/site.ts`): `ssc-kop` header, `ssc-opening` guide opening, `ssc-vak` callout, `ssc-sectie` app section, `ssc-qr` QR code, `ssc-banner` Apple's own banner. `src/assets/app-qr.svg` holds the `ssc-qr` link as a picture: redraw it when that link changes.
 - `src/assets/app-phone-*.webp` are app screens already set in Apple's iPhone frame. Never commit the bare frame.
