@@ -397,7 +397,8 @@ h4 {
   }
 }
 
-/* Phone in scan brackets - the signature element */
+/* App Store frame in scan brackets - the signature element. The frame already
+   shows a whole iPhone, so .phone draws no device border around it. */
 .scan-stage {
   position: relative;
   width: min(21rem, 78vw);
@@ -424,10 +425,8 @@ h4 {
 
 .phone {
   border-radius: clamp(2rem, 5vw, 2.9rem);
-  border: 6px solid var(--ink);
   overflow: hidden;
   box-shadow: var(--shadow-lift);
-  background: var(--ink);
 }
 
 .phone img {

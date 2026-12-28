@@ -367,7 +367,7 @@ export const rookieGuides: Guide[] = [
     title: 'Babe Ruth Rookie Card: Which One Is It and What Moves Its Value',
     metaTitle: 'Babe Ruth Rookie Card Guide: Key Cards & Value Tips',
     description:
-      'PSA explains why the Sporting News Babe Ruth is the rookie and the 1914 Baltimore News card is a pre-rookie. Scan later issues for eBay comps.',
+      'PSA explains why the Sporting News Babe Ruth is the rookie and the 1914 Baltimore News card is a pre-rookie. Scan later issues to see active eBay listings.',
     eyebrow: 'Babe Ruth',
     lede: 'There is no single card every collector agrees is "the" Ruth rookie. PSA published the argument, and it names two different issues with two different jobs.',
     directAnswer:

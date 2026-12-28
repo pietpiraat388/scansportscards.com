@@ -957,7 +957,7 @@ export const guides: Guide[] = [
         h2: 'How to check hockey cards in a mixed box',
         paras: [
           'Sort Young Guns and anything that looks like a premium rookie into one stack. Sort older cardboard into another and check the back language. Scan the first stack. For the second, identification matters as much as condition because the wrong brand version will send you to the wrong sales. There is no hockey-only scanner page. Start on the <a href="/">sports card scanner</a> homepage or the <a href="/best-sports-card-scanner-app">best sports card scanner app</a> comparison.',
-          'Hockey demand is loyal and thinner than football or basketball on many names. A wide range on an estimate often means few sales, not a broken tool. Read the underlying listings when the number would change a keep-or-sell decision.',
+          'Hockey demand is loyal and thinner than football or basketball on many names. A wide range of asking prices often means few active listings, not a broken tool. Read the underlying listings when the number would change a keep-or-sell decision.',
         ],
       },
       {
@@ -1472,7 +1472,7 @@ export const guides: Guide[] = [
       'football-card-scanner',
       'Black phone and a blank card with a blue scan glow on green cloth beside a football',
     ),
-    datePublished: D,
+    datePublished: '2026-08-26',
     dateModified: D,
     related: ['/football-card-values', '/sports-card-worth', '/best-sports-card-scanner-app'],
     sources: [
@@ -1537,7 +1537,7 @@ export const guides: Guide[] = [
         paras: [
           'If you already know the set and you are pricing a six-figure RPA, you want a specialist and a stack of auction results, not a phone estimate. If the card is a junk-wax common of a backup linebacker, you do not need a scan to know it is a bulk lot. The middle is the use case: a binder of mixed rookies, a break leftover, an inherited box where half the cards are numbered and you cannot name the product.',
           'CardSense is iPhone-only. If you need Android, this is not your scanner. If you need to list the card for sale inside the same app, look at marketplace apps in the <a href="/best-sports-card-scanner-app">comparison</a>. This flow ends at identification, comps, and a vault.',
-          'Light from a window beats an overhead bulb on glossy football stock. If the serial number is in foil, tilt until it is readable in the photo. Retake is cheaper than a wrong parallel. Once the ID is right, the estimate is only as good as the recent sales behind it. Thin names bounce. Stars with lots of tape settle.',
+          'Light from a window beats an overhead bulb on glossy football stock. If the serial number is in foil, tilt until it is readable in the photo. Retake is cheaper than a wrong parallel. Once the ID is right, treat the estimate as a starting point and compare it with recent sales of that exact version. Thin names bounce. Stars with lots of tape settle.',
         ],
       },
     ],
@@ -1562,7 +1562,7 @@ export const guides: Guide[] = [
       'basketball-card-scanner',
       'Black phone hovering over a gold-bordered blank card on hardwood, basketball at the bottom of the frame',
     ),
-    datePublished: D,
+    datePublished: '2026-08-26',
     dateModified: D,
     related: ['/basketball-card-values', '/sports-card-worth', '/best-sports-card-scanner-app'],
     sources: [

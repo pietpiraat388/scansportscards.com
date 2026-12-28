@@ -223,19 +223,19 @@ Meta (110–180): scan any card, identify it, see its value and eBay listings; i
 
 ### Long-tail (one URL each)
 
-Every item maps to a pain the listing and screenshots actually show (scan → identify → eBay comps → collection). Keep every existing URL. Add two sport-scanner pages that follow `/baseball-card-scanner` (already striking distance).
+Every item maps to a pain the listing and screenshots actually show (scan → identify → estimated value and active eBay listings → collection). Keep every existing URL. Add two sport-scanner pages that follow `/baseball-card-scanner` (already striking distance).
 
 | Keyword | Vol | KD | Pain (screenshot) | URL |
 | --- | ---: | ---: | --- | --- |
 | best sports card scanner app | 1900 | 35 | Choosing an app; comparison page already pos 5.7 | `/best-sports-card-scanner-app` (keep) |
-| baseball card scanner | 2400 | 13 | Scan baseball cardboard (hero + confirm-card shots) | `/baseball-card-scanner` (keep) |
+| baseball card scanner | 2400 | 13 | Scan baseball cardboard (scan frame + specifications screens) | `/baseball-card-scanner` (keep) |
 | football card scanner | 880 | 20 | Same scan flow, NFL cards | `/football-card-scanner` **new** |
-| basketball card scanner | 320 | 27 | Jordan confirm-card / vault rows | `/basketball-card-scanner` **new** |
+| basketball card scanner | 320 | 27 | Basketball card result / Basketball folder | `/basketball-card-scanner` **new** |
 | what are my sports cards worth | 210 | 9 | Attic/shoebox use case in the listing | `/sports-card-worth` (keep) |
 | how to find value of sports cards | 720 | 16 | How-to SERP (Reddit + CollX + CardLadder). Teach the method; app is the tool. | `/sports-card-worth` (same URL; do not split) |
 | how to check sports card value | 210 | 30 | Five value factors | `/sports-card-value` (keep) |
 | baseball card values | 18100 | 25 | Vault + market-data screens | `/baseball-card-values` (keep) |
-| basketball card values | 4400 | 13 | Vault rows (Jordan, Wembanyama) | `/basketball-card-values` (keep) |
+| basketball card values | 4400 | 13 | Basketball card result + market-data screens | `/basketball-card-values` (keep) |
 | football card values | 5400 | 7 | Supported-sport claim | `/football-card-values` (keep) |
 
 Also keep (already live, impressions, not in the 10): `/sports-card-prices`, `/sports-card-grading`, `/hockey-card-values`, `/soccer-card-values`. Do not 404 them.
@@ -255,7 +255,7 @@ Dropped / poisoned:
 | --- | --- |
 | `<title>` | CardSense: Sports Card Scanner App for Collectors |
 | One H1 | sports card scanner app |
-| Hero lede / meta | identify + eBay value; five sports; free iPhone download |
+| Hero lede / meta | identify + estimated value + active eBay listings; five sports; free iPhone download |
 | How-it-works H2 | scan → identify → market value |
 | Market H2 | sports card prices / live eBay listings |
 | Collection H2 | digital card vault / collection value |
@@ -308,7 +308,7 @@ Subtitle already contains: AI, Grading, Value, Price, Check.
 
 **US visibility:** brand queries only. Not in the top 50 for `sports card scanner`, `baseball card scanner`, or `sports card value`. CollX/PSA/Ludex/StarSnap occupy those lists. A competitor named **CardSense AI - Sports & TCG** sits at #2 for `cardsense` / `card sense`.
 
-**Subtitle keyword gaps:** "AI Grading, Value, Price Check" omits identify, collection, baseball, and eBay. Title already has scanner; do not spend subtitle characters on scanner again. Stronger unused angles (30 chars): collection + baseball, identify + eBay comps.
+**Subtitle keyword gaps:** "AI Grading, Value, Price Check" omits identify, collection, baseball, and eBay. Title already has scanner; do not spend subtitle characters on scanner again. Stronger unused angles (30 chars): collection + baseball, identify + eBay listings.
 
 **Keyword-field suggestions** (skip tokens already in title/subtitle: cardsense, sports, card, scanner, ai, value, price, check, grading):
 
