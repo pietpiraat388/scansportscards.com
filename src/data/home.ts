@@ -159,7 +159,7 @@ export const home = {
       'Live eBay listings to compare asking prices',
       'Folders and a total value for your collection',
     ],
-    note: 'Free to download. Premium unlocks unlimited scans and full market details.',
+    note: 'Free to download. Premium unlocks unlimited scans and your full collection.',
   },
 };
 
