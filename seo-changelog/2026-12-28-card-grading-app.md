@@ -1,6 +1,6 @@
 # 2026-12-28 scansportscards.com card grading apps guide
 
-One new page: `/card-grading-app`. No existing H1, URL, title tag, meta description or direct answer changed. Revert the page by deleting its entry in `src/data/guides.ts`, its feature image, its `llms.txt` line and its `requiredLocs` entry in `scripts/validate-site.mjs`, and by removing the three links below.
+One new page: `/card-grading-app`. No existing H1, URL, title tag, meta description or direct answer changed. Revert the page by deleting its entry in `src/data/guides.ts`, its feature image, its `llms.txt` line, its `README.md` row and its `requiredLocs` entry in `scripts/validate-site.mjs`, and by removing the three links below.
 
 ## New page
 
@@ -23,11 +23,11 @@ One new page: `/card-grading-app`. No existing H1, URL, title tag, meta descript
 
 - Five apps: their own App Store descriptions, plus a Google Play listing for each. The apps were not tested, and the page says so.
 - PSA 10 requirements: psacard.com/gradingstandards.
-- CardSense 1.2.0 shows a condition label after a scan, not a 1 to 10 grade. The page does not promise a grade, and the heading "This app does not grade cards" on `/sports-card-grading` stays.
+- CardSense 1.2.0 suggests a condition such as Near Mint after a scan. That is an AI estimate, not a 1 to 10 grade, and the page does not promise one.
 
 ## Internal links added
 
-- `/sports-card-grading`, under "This app does not grade cards": new paragraph, anchor `card grading apps`
+- `/sports-card-grading`, in the section that says the app does not grade cards: new paragraph, anchor `card grading apps`
 - `/best-sports-card-scanner-app`, under 'What "best" cannot mean': new sentence, anchor `AI card grading apps`
 - `/card-grading-calculator`, under "What this calculator cannot tell you": new sentence, anchor `AI card grading apps`
 - `public/llms.txt`: new line under Guides
