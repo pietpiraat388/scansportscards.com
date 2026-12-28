@@ -93,6 +93,8 @@ const pages = [
     motif: cardMotif,
     // The default 136 runs the corner mark through the CardSense wordmark at x 88.
     frameLeft: 40,
+    // The phone layout crops the image to 16:9, which cuts through a line at 940.
+    siteY: 850,
   },
   {
     slug: 'rookie-card-values',
@@ -142,7 +144,6 @@ const pages = [
     c2: '#0B3BD6',
     motif: gradingMotif,
     frameLeft: 40,
-    // The phone layout crops the image to 16:9, which cuts through a line at 940.
     siteY: 850,
   },
 ];
