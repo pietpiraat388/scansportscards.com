@@ -37,9 +37,9 @@ Built with Astro as a fully static site. The only client-side JavaScript is the 
 - `sitemap-index.xml` via @astrojs/sitemap, with `lastmod` from each page's `dateModified`, `robots.txt`, and `llms.txt` for AI crawlers.
 - Direct-answer blocks at the top of every guide for featured snippets and AI overviews.
 - App Store links carry a campaign name per place (`campaignUrl` in `src/lib/site.ts`): `ssc-kop` header, `ssc-opening` guide opening, `ssc-vak` callout, `ssc-sectie` app section, `ssc-qr` QR code, `ssc-banner` Apple's own banner. `src/assets/app-qr.svg` holds the `ssc-qr` link as a picture: redraw it when that link changes.
-- `src/assets/app-phone-*.webp` are app screens already set in Apple's iPhone frame. Never commit the bare frame.
+- `src/assets/app-phone-*.webp` are screen captures of CardSense 1.2.0 with sample cards, already set in Apple's iPhone frame. Never commit the bare frame.
 - `lastmod` in the sitemap is set in `astro.config.mjs`.
-- All app screenshots are the real App Store assets, optimized to WebP at build time.
+- All other app screenshots are the real App Store assets, optimized to WebP at build time.
 
 ## Commands
 
