@@ -23,6 +23,7 @@ Built with Astro as a fully static site. The only client-side JavaScript is the 
 | `/sports-card-grading` | Guide targeting "sports card grading" / "is grading worth it" |
 | `/best-sports-card-scanner-app` | Comparison: CardSense, CollX, Ludex, StarSnap |
 | `/baseball-card-scanner` | Scan baseball cards from a photo |
+| `/football-cards-worth-money` | Guide targeting "football cards worth money" / "how much is my football card worth" |
 | `/football-card-scanner` | Scan NFL cards from a photo |
 | `/basketball-card-scanner` | Scan NBA cards from a photo |
 | `/card-grading-calculator` | Free tool: centering, likely grade, and profit per grade for PSA, BGS, CGC |

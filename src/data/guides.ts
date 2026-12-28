@@ -322,7 +322,7 @@ export const guides: Guide[] = [
           ordered: true,
           items: [
             '<strong>Sort by era.</strong> The back usually shows a copyright year. Pre-1980 cards deserve individual attention; 1987-1993 cards are mostly mass-printed.',
-            '<strong>Pull the obvious candidates:</strong> stars, <a href="/rookie-card-values">rookies</a>, autographs, serial numbers, anything that looks premium. For baseball, the <a href="/baseball-cards-worth-money">what baseball cards are worth money</a> checklist names the same traits.',
+            '<strong>Pull the obvious candidates:</strong> stars, <a href="/rookie-card-values">rookies</a>, autographs, serial numbers, anything that looks premium. For baseball, the <a href="/baseball-cards-worth-money">what baseball cards are worth money</a> checklist names the same traits; for football, see <a href="/football-cards-worth-money">football cards worth money</a>.',
             '<strong>Scan the candidates</strong> and let the estimates tell you where to spend time. Save them into a folder so you build an inventory.',
             '<strong>Do not toss the rest carelessly.</strong> Sentimental value is real, and bulk lots of commons still find buyers.',
           ],
@@ -872,7 +872,7 @@ export const guides: Guide[] = [
       {
         h2: 'How to check an NFL card you just found',
         paras: [
-          'Look for an RC logo, a serial stamp, a patch window, and an autograph. Those four marks do more than the player name. Photograph the card in light that does not blow out the foil. Confirm year, set, and number. Then read comps for that exact version. The camera walkthrough is on <a href="/football-card-scanner">football card scanner</a>. Still choosing? The <a href="/best-sports-card-scanner-app">sports card scanner app</a> comparison is the next page.',
+          'Look for an RC logo, a serial stamp, a patch window, and an autograph. Those four marks do more than the player name. Dated examples are in <a href="/football-cards-worth-money">football cards worth money</a>. Photograph the card in light that does not blow out the foil. Confirm year, set, and number. Then read comps for that exact version. The camera walkthrough is on <a href="/football-card-scanner">football card scanner</a>. Still choosing? The <a href="/best-sports-card-scanner-app">sports card scanner app</a> comparison is the next page.',
         ],
       },
       {
@@ -1352,7 +1352,7 @@ export const guides: Guide[] = [
       {
         h2: 'Working through a football binder',
         paras: [
-          'Pull quarterback rookies, anything with a patch or signature, and anything numbered. Scan those first. Commons from the junk-wax years can wait; most are not worth a long lookup. Save the keepers so you are not re-identifying them next season.',
+          'Pull quarterback rookies, anything with a patch or signature, and anything numbered. Scan those first. Commons from the junk-wax years can wait; most are not worth a long lookup. The guide to <a href="/football-cards-worth-money">which football cards are worth money</a> shows the exceptions. Save the keepers so you are not re-identifying them next season.',
         ],
       },
       {
@@ -1580,7 +1580,258 @@ export const guides: Guide[] = [
       {
         h2: 'What about basketball cards?',
         paras: [
-          'The same signs apply to NBA cardboard: star rookies, condition, scarce parallels, autographs, high grades, and recent sold demand. Modern basketball sets print the same rookie many ways, so the parallel is often the whole job. This page stays a baseball checklist. For NBA-specific eras and inserts, use the <a href="/basketball-card-values">basketball card values</a> guide.',
+          'The same signs apply to NBA cardboard: star rookies, condition, scarce parallels, autographs, high grades, and recent sold demand. Modern basketball sets print the same rookie many ways, so the parallel is often the whole job. This page stays a baseball checklist. For NBA-specific eras and inserts, use the <a href="/basketball-card-values">basketball card values</a> guide. For NFL cards, see <a href="/football-cards-worth-money">football cards worth money</a>.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'football-cards-worth-money',
+    path: '/football-cards-worth-money',
+    tag: 'Football checklist',
+    title: 'Football Cards Worth Money: Which Ones, and Is Yours One?',
+    metaTitle: 'Football Cards Worth Money: Real Sales and How to Tell',
+    description:
+      'Which football cards are worth money? See dated sales from about $1 to $4.3 million, the signs to look for, and how to find out what your card is worth.',
+    eyebrow: 'Football checklist',
+    lede: 'Most football cards are worth very little, and a few are worth a lot. Dated sales show where the line falls, and a short check tells you which side your card is on.',
+    directAnswer:
+      '<strong>The football cards worth money are mostly star rookie cards in high grade, autographed or low-numbered modern cards, scarce 1990s inserts, and pre-1980 cards of Hall of Famers.</strong> Quarterbacks lead. Most base cards from about 1989 to 1993 sell for a few dollars or less, unless the card is a scarce version or a key rookie graded PSA 10.',
+    cardTitle: 'Which football cards are worth money?',
+    cardText:
+      'Dated sales from about $1 to $4.3 million, what they have in common, and how to check the football card in your hand.',
+    featuredOnHome: true,
+    featureImage: feat(
+      'football-cards-worth-money',
+      'Illustration of two football-style trading cards and a scan frame on a dark green and navy field',
+    ),
+    datePublished: '2026-12-28',
+    dateModified: '2026-12-28',
+    related: ['/football-card-values', '/football-card-scanner', '/sports-card-worth'],
+    sources: [
+      {
+        name: 'Fox Business: Patrick Mahomes rookie card sells for $4.3 million (July 28, 2021)',
+        url: 'https://www.foxbusiness.com/sports/patrick-mahomes-rookie-trading-card-record',
+      },
+      {
+        name: 'CBS Boston: Tom Brady rookie card sells for $3.1 million (June 5, 2021)',
+        url: 'https://www.cbsnews.com/amp/boston/news/tom-brady-rookie-card-auction-championship-word-record',
+      },
+      {
+        name: 'Sports Illustrated: top 5 football card sales, Jim Brown and Bronko Nagurski (December 13, 2026)',
+        url: 'https://www.si.com/collectibles/jim-brown-s-vintage-football-card-leads-weekly-top-5',
+      },
+      {
+        name: 'Sports Illustrated: top 5 football card sales, Tom Brady and Barry Sanders (October 19, 2026)',
+        url: 'https://www.si.com/collectibles/rare-brady-rookie-leads-weekly-top-5-football-card-sales',
+      },
+      {
+        name: 'Sports Illustrated: 2026 Topps Flagship Football rookie sales (August 27, 2026)',
+        url: 'https://www.si.com/collectibles/quarterbacks-dominate-highest-rookie-sales-2026-topps-flagship-football',
+      },
+      {
+        name: 'Sports Illustrated: 1991 Wild Card Brett Favre record (February 15, 2026)',
+        url: 'https://www.si.com/collectibles/1991-wild-card-brett-favre-1000-stripe-psa-10-rc-sets-new-record',
+      },
+      {
+        name: 'Sports Illustrated: 1980s quarterback rookie card sales by grade (January 26, 2026)',
+        url: 'https://www.si.com/collectibles/5-must-own-quarterback-rookie-cards-from-the-1980s',
+      },
+      {
+        name: 'REA auction archive: 1976 Topps Walter Payton, PSA 9 (January 2026)',
+        url: 'https://collectrea.com/archives/2026/January/9/1976-topps-football-148-walter-payton-rookie-psa-mint-9',
+      },
+      {
+        name: 'Sports Illustrated: 1990 Topps football cards (August 16, 2025)',
+        url: 'https://www.si.com/collectibles/top-1990-topps-football-cards-to-collect',
+      },
+      {
+        name: 'Sports Illustrated: 1989 Topps football cards (July 14, 2025)',
+        url: 'https://www.si.com/collectibles/five-1989-topps-football-cards-to-collect',
+      },
+      { name: 'eBay Price Guide (checked December 28, 2026)', url: 'https://pages.ebay.com/price-guide/' },
+      { name: 'CardSense App Store listing (checked December 28, 2026)', url: 'https://apps.apple.com/app/id6757801294' },
+    ],
+    howto: {
+      name: 'How to find out how much a football card is worth',
+      description: 'Identify the exact version, judge the condition, then compare recent sales of that same card.',
+      steps: [
+        {
+          name: 'Identify the exact card',
+          text: 'Note the player, year, set, card number, and any serial number, autograph, patch, or color variation.',
+        },
+        {
+          name: 'Judge the condition',
+          text: 'Check corners, edges, surface, and centering under good light. If the card is graded, use the grade on the label.',
+        },
+        {
+          name: 'Compare recent sales of the same version',
+          text: 'Look at completed sales in the same grade or condition, not asking prices. Use the middle of the range, not the highest sale.',
+        },
+      ],
+    },
+    faqs: [
+      {
+        q: 'How much is my football card worth?',
+        a: 'Your football card is worth about what buyers recently paid for the same player, year, set, card number, and version in the same condition. Identify the version first, then compare several completed sales. An ungraded card should be compared with other ungraded copies, not with a PSA 10.',
+        learnMore: { href: '/sports-card-prices', label: 'How to check sports card prices' },
+      },
+      {
+        q: 'Are 1990 and 1991 football cards worth money?',
+        a: 'Most are not. Sports Illustrated reported in August 2025 that 1990 Topps cards of Joe Montana, John Elway, and Dan Marino typically sell for $1 or less. Exceptions are scarce versions and top-graded rookies: a 1991 Wild Card Brett Favre 1000 Stripe in PSA 10 sold for $18,600 on February 8, 2026.',
+      },
+      {
+        q: 'Are old football cards worth anything?',
+        a: 'Cards from before about 1980 deserve a closer look, especially rookies of Hall of Famers. A 1976 Topps Walter Payton rookie graded PSA 9 sold for $6,458 in January 2026. Age alone is not enough: a common player in worn condition usually stays inexpensive.',
+      },
+      {
+        q: 'What is the most expensive football card ever sold?',
+        a: 'The highest sale we could confirm is a one-of-one 2017 National Treasures Patrick Mahomes rookie autograph with an NFL shield patch. It sold for $4.3 million in July 2021, passing a Tom Brady rookie that sold for $3.1 million the month before.',
+      },
+      {
+        q: 'Should I get my football card graded?',
+        a: 'Only when the likely graded price beats the ungraded price plus the grading fee and shipping. The grade matters: in January 2026 a 1987 Topps Jim Kelly rookie sold for $620 in PSA 10 but about $30 in PSA 8. Look up prices for the grade you realistically expect.',
+        learnMore: { href: '/card-grading-calculator', label: 'Check a card with the grading calculator' },
+      },
+    ],
+    sections: [
+      {
+        h2: 'What football cards actually sold for',
+        id: 'examples',
+        paras: [
+          'These are past sales, not price quotes. Each row names the exact version, the date, and a source you can open, plus the grade where the source gives one. Some prices include an auction buyer\'s premium. Your copy can sell for more or less.',
+        ],
+        table: {
+          headers: ['Card and grade', 'Sold for', 'Date and source'],
+          rows: [
+            [
+              '2017 National Treasures Patrick Mahomes rookie autograph, NFL shield, 1 of 1, BGS 8.5',
+              '$4.3 million',
+              'July 2021, <a href="https://www.foxbusiness.com/sports/patrick-mahomes-rookie-trading-card-record" rel="noopener">Fox Business</a>',
+            ],
+            [
+              '2000 Playoff Contenders Championship Ticket Tom Brady autograph, numbered to 100, PSA 8',
+              '$854,000',
+              'Oct 14, 2026, <a href="https://www.si.com/collectibles/rare-brady-rookie-leads-weekly-top-5-football-card-sales" rel="noopener">Sports Illustrated</a>',
+            ],
+            [
+              '1958 Topps Jim Brown #62, PSA 8.5',
+              '$207,400',
+              'Dec 6, 2026, <a href="https://www.si.com/collectibles/jim-brown-s-vintage-football-card-leads-weekly-top-5" rel="noopener">Sports Illustrated</a>',
+            ],
+            [
+              '1935 National Chicle Bronko Nagurski #34, PSA 4',
+              '$116,850',
+              'Dec 6, 2026, <a href="https://www.si.com/collectibles/jim-brown-s-vintage-football-card-leads-weekly-top-5" rel="noopener">Sports Illustrated</a>',
+            ],
+            [
+              '1998 Metal Universe Precious Metal Gems Barry Sanders, numbered to 50, PSA 9',
+              '$96,380',
+              'Oct 17, 2026, <a href="https://www.si.com/collectibles/rare-brady-rookie-leads-weekly-top-5-football-card-sales" rel="noopener">Sports Illustrated</a>',
+            ],
+            [
+              '1991 Wild Card Brett Favre #119, 1000 Stripe, PSA 10',
+              '$18,600',
+              'Feb 8, 2026, <a href="https://www.si.com/collectibles/1991-wild-card-brett-favre-1000-stripe-psa-10-rc-sets-new-record" rel="noopener">Sports Illustrated</a>',
+            ],
+            [
+              '1976 Topps Walter Payton rookie #148, PSA 9',
+              '$6,458',
+              'Jan 2026, <a href="https://collectrea.com/archives/2026/January/9/1976-topps-football-148-walter-payton-rookie-psa-mint-9" rel="noopener">REA archive</a>',
+            ],
+            [
+              '2026 Topps Fernando Mendoza First Signature autograph, blue ink',
+              '$3,050',
+              'Aug 26, 2026, <a href="https://www.si.com/collectibles/quarterbacks-dominate-highest-rookie-sales-2026-topps-flagship-football" rel="noopener">Sports Illustrated</a>',
+            ],
+            [
+              '1990 Topps Traded Emmitt Smith rookie #27T, ungraded',
+              '$8 to $12',
+              'Reported Aug 2025, <a href="https://www.si.com/collectibles/top-1990-topps-football-cards-to-collect" rel="noopener">Sports Illustrated</a>',
+            ],
+            [
+              '1990 Topps Joe Montana, John Elway, or Dan Marino',
+              '$1 or less',
+              'Reported Aug 2025, <a href="https://www.si.com/collectibles/top-1990-topps-football-cards-to-collect" rel="noopener">Sports Illustrated</a>',
+            ],
+          ],
+        },
+      },
+      {
+        h2: 'What the football cards worth money have in common',
+        paras: ['A card does not need every trait below. One strong trait plus real demand is often enough.'],
+        list: {
+          items: [
+            '<strong>A star\'s true rookie card.</strong> It is the version collectors want most, and quarterbacks lead the football market. <a href="/rookie-card-values">Rookie card values</a> explains how to tell a true rookie from a later card.',
+            '<strong>A low serial number.</strong> A stamp such as 12/50 means only 50 copies of that version were made. The Barry Sanders card above is one of 50.',
+            '<strong>An autograph or a patch.</strong> The Mahomes and Brady cards above are both signed rookies. Compare them only with signed copies.',
+            '<strong>Scarce 1990s inserts and parallels.</strong> The Sanders and Favre cards above are rare versions. Ordinary base cards of the same players cost far less.',
+            '<strong>Age plus a Hall of Fame name.</strong> The 1935 Nagurski brought six figures in PSA 4, a low grade. Sports Illustrated listed only 23 copies graded PSA 4.',
+          ],
+        },
+      },
+      {
+        h2: 'Same card, different grade: how much condition changes the price',
+        id: 'grades',
+        paras: [
+          'PSA has graded thousands of copies of each of these four quarterback rookies. The gap between grades shows why a clean-looking copy is not automatically a valuable one. All figures come from sales <a href="https://www.si.com/collectibles/5-must-own-quarterback-rookie-cards-from-the-1980s" rel="noopener">reported by Sports Illustrated on January 26, 2026</a>.',
+        ],
+        table: {
+          headers: ['Card', 'PSA 10', 'PSA 9', 'PSA 8'],
+          rows: [
+            ['1981 Topps Joe Montana #216', '$62,200', '$2,645', '$390'],
+            ['1984 Topps John Elway #63', '$13,000', '$660', '$122.50'],
+            ['1984 Topps Dan Marino #123', '$5,100', '$385 to $426.77', '$105.50 to $108.50'],
+            ['1987 Topps Jim Kelly #362', '$620', '$63', '$30'],
+          ],
+        },
+      },
+      {
+        h2: 'How much is my football card worth?',
+        id: 'how-much-is-my-football-card-worth',
+        answer:
+          '<strong>Your football card is worth about what buyers recently paid for the same version in the same condition.</strong> Find the year, set, card number, and any serial number or autograph. Judge the condition. Then compare several completed sales and use the middle of the range, not the highest one.',
+        paras: [],
+        list: {
+          ordered: true,
+          items: [
+            '<strong>Turn the card over.</strong> The back usually shows the card number and a copyright year. On modern cards it often names the set.',
+            '<strong>Look for what makes it different.</strong> Check for a stamped serial number, an autograph, a patch window, or a border or foil color the base card does not have.',
+            '<strong>Judge the condition strictly.</strong> Look at corners, edges, surface, and centering. A crease or a soft corner rules out the top grades.',
+            '<strong>Compare completed sales.</strong> On eBay, filter search results by Sold Items. The free <a href="https://pages.ebay.com/price-guide/" rel="noopener">eBay Price Guide</a> is built on completed sales. Our guide to <a href="/sports-card-prices">sports card prices</a> explains average, median, and range.',
+          ],
+        },
+        cta: {
+          title: 'Not sure which football card you have?',
+          text: 'Photograph it with CardSense. The app identifies the player, team, year, set, card number, and rarity, then shows an estimated value and live eBay listings to compare asking prices.',
+        },
+      },
+      {
+        h2: 'Are football cards from 1989, 1990, and 1991 worth money?',
+        id: 'junk-wax-football-cards',
+        paras: [
+          'Usually not. Card companies printed far more than collectors needed in these years, so famous names are easy to find. A PSA 10 of a key rookie can still sell for real money, but the same card ungraded often sells for less than a grading fee.',
+          'The 1990 Topps Emmitt Smith shows the difference. Sports Illustrated reported $8 to $12 for ungraded copies of his Traded set rookie and $200 for a PSA 10. The 1989 Topps Traded Barry Sanders rookie was about $10 ungraded and $137 in PSA 10. Both reports are from summer 2025.',
+          'Watch the words on the front too. 1990 Topps cards of Troy Aikman and Deion Sanders say "Topps Super Rookie", but they are not considered rookie cards.',
+        ],
+      },
+      {
+        h2: 'Football cards that usually are not worth much',
+        paras: [],
+        list: {
+          items: [
+            '<strong>Base cards of non-stars</strong> from any mass-produced set, old or new.',
+            '<strong>Damaged cards</strong> with creases, writing, stains, or trimmed edges, unless the card is truly scarce.',
+            '<strong>Reprints and tributes</strong> that copy a famous old card. Look for the word "reprint" and a modern copyright year on the back.',
+            '<strong>Complete sets from about 1989 to 1993</strong> with no scarce inserts.',
+          ],
+        },
+      },
+      {
+        h2: 'What to do with a football card that looks valuable',
+        paras: [
+          'Put it in a sleeve and a rigid holder, and do not clean it. Then compare the likely graded price with the ungraded price before you pay for grading. The <a href="/card-grading-calculator">card grading calculator</a> runs that comparison.',
+          'For the wider market, including why quarterbacks cost more and how a season moves prices, read <a href="/football-card-values">football card values</a>. For help photographing foil and serial numbers, use the <a href="/football-card-scanner">football card scanner</a> guide. If your box also holds baseball, the <a href="/baseball-cards-worth-money">baseball cards worth money</a> checklist covers that side.',
         ],
       },
     ],
