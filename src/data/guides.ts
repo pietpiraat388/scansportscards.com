@@ -1699,68 +1699,58 @@ export const guides: Guide[] = [
         h2: 'What football cards actually sold for',
         id: 'examples',
         paras: [
-          'These are past sales, not price quotes. Each row names the exact version, the grade, the date, and a source you can open. Some prices include an auction buyer\'s premium. Your copy can sell for more or less.',
+          'These are past sales, not price quotes. Each row names the exact version, the date, and a source you can open, plus the grade where the source gives one. Some prices include an auction buyer\'s premium. Your copy can sell for more or less.',
         ],
         table: {
-          headers: ['Card', 'Grade', 'Sold for', 'Date and source'],
+          headers: ['Card and grade', 'Sold for', 'Date and source'],
           rows: [
             [
-              '2017 National Treasures Patrick Mahomes rookie autograph, NFL shield, 1 of 1',
-              'BGS 8.5',
+              '2017 National Treasures Patrick Mahomes rookie autograph, NFL shield, 1 of 1, BGS 8.5',
               '$4.3 million',
               'July 2021, <a href="https://www.foxbusiness.com/sports/patrick-mahomes-rookie-trading-card-record" rel="noopener">Fox Business</a>',
             ],
             [
-              '2000 Playoff Contenders Championship Ticket Tom Brady autograph, numbered to 100',
-              'PSA 8',
+              '2000 Playoff Contenders Championship Ticket Tom Brady autograph, numbered to 100, PSA 8',
               '$854,000',
               'Oct 14, 2026, <a href="https://www.si.com/collectibles/rare-brady-rookie-leads-weekly-top-5-football-card-sales" rel="noopener">Sports Illustrated</a>',
             ],
             [
-              '1958 Topps Jim Brown #62',
-              'PSA 8.5',
+              '1958 Topps Jim Brown #62, PSA 8.5',
               '$207,400',
               'Dec 6, 2026, <a href="https://www.si.com/collectibles/jim-brown-s-vintage-football-card-leads-weekly-top-5" rel="noopener">Sports Illustrated</a>',
             ],
             [
-              '1935 National Chicle Bronko Nagurski #34',
-              'PSA 4',
+              '1935 National Chicle Bronko Nagurski #34, PSA 4',
               '$116,850',
               'Dec 6, 2026, <a href="https://www.si.com/collectibles/jim-brown-s-vintage-football-card-leads-weekly-top-5" rel="noopener">Sports Illustrated</a>',
             ],
             [
-              '1998 Metal Universe Precious Metal Gems Barry Sanders, numbered to 50',
-              'PSA 9',
+              '1998 Metal Universe Precious Metal Gems Barry Sanders, numbered to 50, PSA 9',
               '$96,380',
               'Oct 17, 2026, <a href="https://www.si.com/collectibles/rare-brady-rookie-leads-weekly-top-5-football-card-sales" rel="noopener">Sports Illustrated</a>',
             ],
             [
-              '1991 Wild Card Brett Favre #119, 1000 Stripe',
-              'PSA 10',
+              '1991 Wild Card Brett Favre #119, 1000 Stripe, PSA 10',
               '$18,600',
               'Feb 8, 2026, <a href="https://www.si.com/collectibles/1991-wild-card-brett-favre-1000-stripe-psa-10-rc-sets-new-record" rel="noopener">Sports Illustrated</a>',
             ],
             [
-              '1976 Topps Walter Payton rookie #148',
-              'PSA 9',
+              '1976 Topps Walter Payton rookie #148, PSA 9',
               '$6,458',
               'Jan 2026, <a href="https://collectrea.com/archives/2026/January/9/1976-topps-football-148-walter-payton-rookie-psa-mint-9" rel="noopener">REA archive</a>',
             ],
             [
               '2026 Topps Fernando Mendoza First Signature autograph, blue ink',
-              'Not stated',
               '$3,050',
               'Aug 26, 2026, <a href="https://www.si.com/collectibles/quarterbacks-dominate-highest-rookie-sales-2026-topps-flagship-football" rel="noopener">Sports Illustrated</a>',
             ],
             [
-              '1990 Topps Traded Emmitt Smith rookie #27T',
-              'Ungraded',
+              '1990 Topps Traded Emmitt Smith rookie #27T, ungraded',
               '$8 to $12',
               'Reported Aug 2025, <a href="https://www.si.com/collectibles/top-1990-topps-football-cards-to-collect" rel="noopener">Sports Illustrated</a>',
             ],
             [
               '1990 Topps Joe Montana, John Elway, or Dan Marino',
-              'Not stated',
               '$1 or less',
               'Reported Aug 2025, <a href="https://www.si.com/collectibles/top-1990-topps-football-cards-to-collect" rel="noopener">Sports Illustrated</a>',
             ],
@@ -1787,7 +1777,7 @@ export const guides: Guide[] = [
           'PSA has graded thousands of copies of each of these four quarterback rookies. The gap between grades shows why a clean-looking copy is not automatically a valuable one. All figures come from sales <a href="https://www.si.com/collectibles/5-must-own-quarterback-rookie-cards-from-the-1980s" rel="noopener">reported by Sports Illustrated on January 26, 2026</a>.',
         ],
         table: {
-          headers: ['Rookie card', 'PSA 10', 'PSA 9', 'PSA 8'],
+          headers: ['Card', 'PSA 10', 'PSA 9', 'PSA 8'],
           rows: [
             ['1981 Topps Joe Montana #216', '$62,200', '$2,645', '$390'],
             ['1984 Topps John Elway #63', '$13,000', '$660', '$122.50'],
