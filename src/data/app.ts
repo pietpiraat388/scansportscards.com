@@ -6,6 +6,8 @@ export const APP = {
   siteUrl: 'https://scansportscards.com',
   appStoreUrl: 'https://apps.apple.com/app/id6757801294',
   appStoreId: '6757801294',
+  /** App Store Connect provider token, the same for every app of this developer. */
+  providerToken: '127544120',
   bundleId: 'com.parivee.cardlens',
   developer: 'Patrick van der Ploeg',
   sellerUrl: 'https://www.vejoapps.com',

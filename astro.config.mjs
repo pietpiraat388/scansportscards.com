@@ -8,7 +8,8 @@ export default defineConfig({
   redirects: {
     '/sitemap.xml': '/sitemap-index.xml',
   },
-  integrations: [sitemap()],
+  // The day every page last changed. A change to some pages only needs `serialize` with a date per page.
+  integrations: [sitemap({ lastmod: new Date('2026-12-28') })],
   build: {
     inlineStylesheets: 'always',
   },

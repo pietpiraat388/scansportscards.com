@@ -1,6 +1,11 @@
 ---
+import { Image } from 'astro:assets';
 import AppStoreBadge from './AppStoreBadge.astro';
+import qr from '../assets/app-qr.svg';
+import phoneScan from '../assets/app-phone-scan.webp';
+import phoneResult from '../assets/app-phone-result.webp';
 import { home } from '../data';
+import { campaignUrl } from '../lib/site';
 
 interface Props {
   title?: string;
@@ -14,12 +19,42 @@ const {
 ---
 
 <section class="section section--ink cta-band">
-  <div class="wrap">
-    <h2>{title}</h2>
-    <p>{text}</p>
-    <div class="cta-band__actions">
-      <AppStoreBadge />
+  <div class="wrap cta-band__inner">
+    <div>
+      <h2>{title}</h2>
+      <p>{text}</p>
+      <ul class="cta-band__points">
+        {home.cta.points.map((point) => <li>{point}</li>)}
+      </ul>
+      <div class="cta-band__actions">
+        <AppStoreBadge href={campaignUrl('ssc-sectie')} />
+        <div class="cta-band__qr">
+          <img src={qr.src} alt="QR code for CardSense on the App Store" width="108" height="108" loading="lazy" />
+          <span>On a computer?<br />Scan with your<br />iPhone camera.</span>
+        </div>
+      </div>
+      <p class="cta-band__note">{home.cta.note}</p>
     </div>
-    <p class="cta-band__note">{home.cta.note}</p>
+    <div class="cta-band__phones">
+      <Image
+        class="cta-band__scan"
+        src={phoneScan}
+        alt="CardSense on iPhone, framing a hockey card in the scan screen"
+        width={240}
+        widths={[240, 480]}
+        sizes="240px"
+        format="webp"
+        loading="lazy"
+      />
+      <Image
+        src={phoneResult}
+        alt="CardSense on iPhone, showing a card result with player, set, and estimated value"
+        width={260}
+        widths={[260, 520, 780]}
+        sizes="260px"
+        format="webp"
+        loading="lazy"
+      />
+    </div>
   </div>
 </section>

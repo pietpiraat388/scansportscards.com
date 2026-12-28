@@ -1,0 +1,11 @@
+---
+import { campaignUrl, type AppPlacement } from '../lib/site';
+
+interface Props {
+  placement: AppPlacement;
+}
+
+const { placement } = Astro.props;
+---
+
+<a class="btn btn--primary app-button" href={campaignUrl(placement)} rel="noopener">Get CardSense for iPhone</a>
