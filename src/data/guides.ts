@@ -1232,7 +1232,7 @@ export const guides: Guide[] = [
       },
       {
         q: 'Does CardSense grade cards?',
-        a: 'No. CardSense identifies a sports card, estimates its value, and shows a condition label such as Near Mint. It does not show a 1 to 10 grade after a scan, and the label is not a professional opinion. Use one of the apps above for an estimated grade, or a grading company for an official one.',
+        a: 'No. CardSense identifies a sports card, estimates its value, and suggests a condition, such as Near Mint, from the photo. That is an AI estimate, not a 1 to 10 grade. Use one of the apps above for an estimated grade, or a grading company for an official one.',
       },
       {
         q: 'Should I use a grading app before sending a card to PSA?',
@@ -1244,7 +1244,7 @@ export const guides: Guide[] = [
       {
         h2: 'Disclosure: CardSense is ours, and it is not a card grader',
         paras: [
-          'This site belongs to CardSense, an iPhone app that identifies sports cards. It does not give a 1 to 10 grade after a scan, so it is not one of the five apps compared here. The links to them are not affiliate links. We read their public store listings on December 28, 2026, and did not test how well they grade.',
+          'This site belongs to CardSense, an iPhone app that identifies sports cards and estimates their value and condition. It does not give a 1 to 10 grade after a scan, so it is not one of the five apps compared here. The links to them are not affiliate links. We read their public store listings on December 28, 2026, and did not test how well they grade.',
         ],
       },
       {
